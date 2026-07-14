@@ -1,0 +1,865 @@
+year,month,quarter,region,expense_category,amount
+2022,1,Q1,North,Salaries,12960.66
+2022,2,Q1,North,Salaries,16104.04
+2022,3,Q1,North,Salaries,16260.71
+2022,4,Q2,North,Salaries,16788.62
+2022,5,Q2,North,Salaries,14258.13
+2022,6,Q2,North,Salaries,14123.08
+2022,7,Q3,North,Salaries,15204.12
+2022,8,Q3,North,Salaries,16630.18
+2022,9,Q3,North,Salaries,14709.24
+2022,10,Q4,North,Salaries,14099.15
+2022,11,Q4,North,Salaries,16834.87
+2022,12,Q4,North,Salaries,15063.54
+2022,1,Q1,North,Marketing,3588.84
+2022,2,Q1,North,Marketing,3471.95
+2022,3,Q1,North,Marketing,4104.99
+2022,4,Q2,North,Marketing,3411.74
+2022,5,Q2,North,Marketing,4302.28
+2022,6,Q2,North,Marketing,3245.07
+2022,7,Q3,North,Marketing,4191.62
+2022,8,Q3,North,Marketing,3774.63
+2022,9,Q3,North,Marketing,3583.31
+2022,10,Q4,North,Marketing,3622.18
+2022,11,Q4,North,Marketing,4034.13
+2022,12,Q4,North,Marketing,3589.85
+2022,1,Q1,North,Rent & Utilities,3428.5
+2022,2,Q1,North,Rent & Utilities,2953.24
+2022,3,Q1,North,Rent & Utilities,3222.15
+2022,4,Q2,North,Rent & Utilities,2760.48
+2022,5,Q2,North,Rent & Utilities,2602.59
+2022,6,Q2,North,Rent & Utilities,3338.74
+2022,7,Q3,North,Rent & Utilities,2719.18
+2022,8,Q3,North,Rent & Utilities,2849.15
+2022,9,Q3,North,Rent & Utilities,3442.6
+2022,10,Q4,North,Rent & Utilities,2598.08
+2022,11,Q4,North,Rent & Utilities,3223.02
+2022,12,Q4,North,Rent & Utilities,2619.05
+2022,1,Q1,North,Logistics,2491.49
+2022,2,Q1,North,Logistics,2628.52
+2022,3,Q1,North,Logistics,2206.25
+2022,4,Q2,North,Logistics,2107.24
+2022,5,Q2,North,Logistics,2359.15
+2022,6,Q2,North,Logistics,2148.0
+2022,7,Q3,North,Logistics,2273.42
+2022,8,Q3,North,Logistics,2119.44
+2022,9,Q3,North,Logistics,2460.63
+2022,10,Q4,North,Logistics,2053.97
+2022,11,Q4,North,Logistics,2510.95
+2022,12,Q4,North,Logistics,2510.26
+2022,1,Q1,North,Technology,1145.24
+2022,2,Q1,North,Technology,1096.86
+2022,3,Q1,North,Technology,1297.44
+2022,4,Q2,North,Technology,1343.16
+2022,5,Q2,North,Technology,1108.5
+2022,6,Q2,North,Technology,1171.35
+2022,7,Q3,North,Technology,1253.88
+2022,8,Q3,North,Technology,1339.3
+2022,9,Q3,North,Technology,1322.25
+2022,10,Q4,North,Technology,1096.98
+2022,11,Q4,North,Technology,1065.48
+2022,12,Q4,North,Technology,1380.16
+2022,1,Q1,North,Administrative,936.66
+2022,2,Q1,North,Administrative,1103.62
+2022,3,Q1,North,Administrative,1067.8
+2022,4,Q2,North,Administrative,914.71
+2022,5,Q2,North,Administrative,965.42
+2022,6,Q2,North,Administrative,1063.5
+2022,7,Q3,North,Administrative,1121.03
+2022,8,Q3,North,Administrative,988.32
+2022,9,Q3,North,Administrative,1047.33
+2022,10,Q4,North,Administrative,1030.79
+2022,11,Q4,North,Administrative,900.0
+2022,12,Q4,North,Administrative,901.79
+2022,1,Q1,South,Salaries,12920.47
+2022,2,Q1,South,Salaries,16756.51
+2022,3,Q1,South,Salaries,13047.14
+2022,4,Q2,South,Salaries,16407.94
+2022,5,Q2,South,Salaries,15287.83
+2022,6,Q2,South,Salaries,14074.15
+2022,7,Q3,South,Salaries,16149.3
+2022,8,Q3,South,Salaries,16973.76
+2022,9,Q3,South,Salaries,13136.8
+2022,10,Q4,South,Salaries,12975.31
+2022,11,Q4,South,Salaries,16334.55
+2022,12,Q4,South,Salaries,16108.86
+2022,1,Q1,South,Marketing,3435.29
+2022,2,Q1,South,Marketing,4064.79
+2022,3,Q1,South,Marketing,3526.67
+2022,4,Q2,South,Marketing,3662.13
+2022,5,Q2,South,Marketing,3763.59
+2022,6,Q2,South,Marketing,3260.99
+2022,7,Q3,South,Marketing,3477.85
+2022,8,Q3,South,Marketing,4071.37
+2022,9,Q3,South,Marketing,4042.53
+2022,10,Q4,South,Marketing,3969.69
+2022,11,Q4,South,Marketing,3485.6
+2022,12,Q4,South,Marketing,4303.22
+2022,1,Q1,South,Rent & Utilities,2836.4
+2022,2,Q1,South,Rent & Utilities,2840.11
+2022,3,Q1,South,Rent & Utilities,2670.54
+2022,4,Q2,South,Rent & Utilities,2605.62
+2022,5,Q2,South,Rent & Utilities,2773.65
+2022,6,Q2,South,Rent & Utilities,2639.07
+2022,7,Q3,South,Rent & Utilities,2755.22
+2022,8,Q3,South,Rent & Utilities,3318.05
+2022,9,Q3,South,Rent & Utilities,2780.21
+2022,10,Q4,South,Rent & Utilities,2615.98
+2022,11,Q4,South,Rent & Utilities,3303.94
+2022,12,Q4,South,Rent & Utilities,2866.46
+2022,1,Q1,South,Logistics,2345.3
+2022,2,Q1,South,Logistics,2357.64
+2022,3,Q1,South,Logistics,2354.63
+2022,4,Q2,South,Logistics,2422.21
+2022,5,Q2,South,Logistics,2548.87
+2022,6,Q2,South,Logistics,2502.09
+2022,7,Q3,South,Logistics,2065.36
+2022,8,Q3,South,Logistics,2249.49
+2022,9,Q3,South,Logistics,2331.87
+2022,10,Q4,South,Logistics,2061.42
+2022,11,Q4,South,Logistics,2538.81
+2022,12,Q4,South,Logistics,2309.36
+2022,1,Q1,South,Technology,1356.92
+2022,2,Q1,South,Technology,1323.38
+2022,3,Q1,South,Technology,1399.98
+2022,4,Q2,South,Technology,1159.85
+2022,5,Q2,South,Technology,1189.45
+2022,6,Q2,South,Technology,1277.94
+2022,7,Q3,South,Technology,1361.85
+2022,8,Q3,South,Technology,1393.22
+2022,9,Q3,South,Technology,1172.26
+2022,10,Q4,South,Technology,1360.97
+2022,11,Q4,South,Technology,1351.06
+2022,12,Q4,South,Technology,1286.79
+2022,1,Q1,South,Administrative,1043.56
+2022,2,Q1,South,Administrative,1131.38
+2022,3,Q1,South,Administrative,960.78
+2022,4,Q2,South,Administrative,943.93
+2022,5,Q2,South,Administrative,1129.95
+2022,6,Q2,South,Administrative,898.16
+2022,7,Q3,South,Administrative,1054.36
+2022,8,Q3,South,Administrative,905.12
+2022,9,Q3,South,Administrative,981.48
+2022,10,Q4,South,Administrative,888.94
+2022,11,Q4,South,Administrative,909.63
+2022,12,Q4,South,Administrative,900.39
+2022,1,Q1,East,Salaries,13400.28
+2022,2,Q1,East,Salaries,13538.36
+2022,3,Q1,East,Salaries,13848.34
+2022,4,Q2,East,Salaries,16330.16
+2022,5,Q2,East,Salaries,12970.07
+2022,6,Q2,East,Salaries,15401.25
+2022,7,Q3,East,Salaries,14552.84
+2022,8,Q3,East,Salaries,14671.06
+2022,9,Q3,East,Salaries,12772.3
+2022,10,Q4,East,Salaries,13003.51
+2022,11,Q4,East,Salaries,15114.1
+2022,12,Q4,East,Salaries,17233.9
+2022,1,Q1,East,Marketing,3569.29
+2022,2,Q1,East,Marketing,4135.28
+2022,3,Q1,East,Marketing,3210.78
+2022,4,Q2,East,Marketing,3401.52
+2022,5,Q2,East,Marketing,3204.72
+2022,6,Q2,East,Marketing,3806.22
+2022,7,Q3,East,Marketing,3642.52
+2022,8,Q3,East,Marketing,3914.76
+2022,9,Q3,East,Marketing,3200.28
+2022,10,Q4,East,Marketing,3949.18
+2022,11,Q4,East,Marketing,3519.46
+2022,12,Q4,East,Marketing,3790.04
+2022,1,Q1,East,Rent & Utilities,2871.4
+2022,2,Q1,East,Rent & Utilities,2775.69
+2022,3,Q1,East,Rent & Utilities,3232.34
+2022,4,Q2,East,Rent & Utilities,2659.86
+2022,5,Q2,East,Rent & Utilities,3052.52
+2022,6,Q2,East,Rent & Utilities,2953.69
+2022,7,Q3,East,Rent & Utilities,2918.54
+2022,8,Q3,East,Rent & Utilities,3394.26
+2022,9,Q3,East,Rent & Utilities,2701.8
+2022,10,Q4,East,Rent & Utilities,2903.12
+2022,11,Q4,East,Rent & Utilities,3421.73
+2022,12,Q4,East,Rent & Utilities,2691.0
+2022,1,Q1,East,Logistics,2172.97
+2022,2,Q1,East,Logistics,2609.36
+2022,3,Q1,East,Logistics,2016.16
+2022,4,Q2,East,Logistics,2560.59
+2022,5,Q2,East,Logistics,2638.81
+2022,6,Q2,East,Logistics,2493.01
+2022,7,Q3,East,Logistics,2115.36
+2022,8,Q3,East,Logistics,2389.83
+2022,9,Q3,East,Logistics,2252.61
+2022,10,Q4,East,Logistics,2140.46
+2022,11,Q4,East,Logistics,2432.93
+2022,12,Q4,East,Logistics,2593.27
+2022,1,Q1,East,Technology,1175.2
+2022,2,Q1,East,Technology,1094.23
+2022,3,Q1,East,Technology,1415.79
+2022,4,Q2,East,Technology,1428.27
+2022,5,Q2,East,Technology,1356.93
+2022,6,Q2,East,Technology,1401.89
+2022,7,Q3,East,Technology,1221.07
+2022,8,Q3,East,Technology,1294.06
+2022,9,Q3,East,Technology,1073.96
+2022,10,Q4,East,Technology,1063.53
+2022,11,Q4,East,Technology,1128.64
+2022,12,Q4,East,Technology,1405.18
+2022,1,Q1,East,Administrative,1064.56
+2022,2,Q1,East,Administrative,915.5
+2022,3,Q1,East,Administrative,1007.25
+2022,4,Q2,East,Administrative,1042.68
+2022,5,Q2,East,Administrative,921.69
+2022,6,Q2,East,Administrative,1116.43
+2022,7,Q3,East,Administrative,1127.43
+2022,8,Q3,East,Administrative,969.49
+2022,9,Q3,East,Administrative,1064.09
+2022,10,Q4,East,Administrative,925.14
+2022,11,Q4,East,Administrative,1109.58
+2022,12,Q4,East,Administrative,883.32
+2022,1,Q1,West,Salaries,16774.88
+2022,2,Q1,West,Salaries,16558.48
+2022,3,Q1,West,Salaries,16638.35
+2022,4,Q2,West,Salaries,16148.51
+2022,5,Q2,West,Salaries,14677.74
+2022,6,Q2,West,Salaries,14358.29
+2022,7,Q3,West,Salaries,12952.98
+2022,8,Q3,West,Salaries,16472.47
+2022,9,Q3,West,Salaries,15149.99
+2022,10,Q4,West,Salaries,13952.15
+2022,11,Q4,West,Salaries,15486.94
+2022,12,Q4,West,Salaries,14962.45
+2022,1,Q1,West,Marketing,3706.92
+2022,2,Q1,West,Marketing,4072.01
+2022,3,Q1,West,Marketing,3736.83
+2022,4,Q2,West,Marketing,3953.61
+2022,5,Q2,West,Marketing,3530.67
+2022,6,Q2,West,Marketing,4145.22
+2022,7,Q3,West,Marketing,3331.35
+2022,8,Q3,West,Marketing,3934.44
+2022,9,Q3,West,Marketing,3500.11
+2022,10,Q4,West,Marketing,4198.75
+2022,11,Q4,West,Marketing,3327.8
+2022,12,Q4,West,Marketing,3883.31
+2022,1,Q1,West,Rent & Utilities,2692.38
+2022,2,Q1,West,Rent & Utilities,2700.73
+2022,3,Q1,West,Rent & Utilities,2734.19
+2022,4,Q2,West,Rent & Utilities,2566.19
+2022,5,Q2,West,Rent & Utilities,2648.31
+2022,6,Q2,West,Rent & Utilities,3257.86
+2022,7,Q3,West,Rent & Utilities,2908.67
+2022,8,Q3,West,Rent & Utilities,2871.49
+2022,9,Q3,West,Rent & Utilities,3111.64
+2022,10,Q4,West,Rent & Utilities,2925.32
+2022,11,Q4,West,Rent & Utilities,3181.49
+2022,12,Q4,West,Rent & Utilities,3172.41
+2022,1,Q1,West,Logistics,2219.38
+2022,2,Q1,West,Logistics,2129.93
+2022,3,Q1,West,Logistics,2651.11
+2022,4,Q2,West,Logistics,2236.0
+2022,5,Q2,West,Logistics,2597.22
+2022,6,Q2,West,Logistics,2654.36
+2022,7,Q3,West,Logistics,2561.62
+2022,8,Q3,West,Logistics,2434.87
+2022,9,Q3,West,Logistics,2679.43
+2022,10,Q4,West,Logistics,2326.9
+2022,11,Q4,West,Logistics,2644.91
+2022,12,Q4,West,Logistics,2024.58
+2022,1,Q1,West,Technology,1393.83
+2022,2,Q1,West,Technology,1107.44
+2022,3,Q1,West,Technology,1371.85
+2022,4,Q2,West,Technology,1332.93
+2022,5,Q2,West,Technology,1350.12
+2022,6,Q2,West,Technology,1431.53
+2022,7,Q3,West,Technology,1091.26
+2022,8,Q3,West,Technology,1389.59
+2022,9,Q3,West,Technology,1415.11
+2022,10,Q4,West,Technology,1387.29
+2022,11,Q4,West,Technology,1099.66
+2022,12,Q4,West,Technology,1152.02
+2022,1,Q1,West,Administrative,1130.05
+2022,2,Q1,West,Administrative,1032.66
+2022,3,Q1,West,Administrative,1055.02
+2022,4,Q2,West,Administrative,966.82
+2022,5,Q2,West,Administrative,864.1
+2022,6,Q2,West,Administrative,1100.39
+2022,7,Q3,West,Administrative,1038.91
+2022,8,Q3,West,Administrative,888.27
+2022,9,Q3,West,Administrative,1051.8
+2022,10,Q4,West,Administrative,1053.83
+2022,11,Q4,West,Administrative,947.53
+2022,12,Q4,West,Administrative,1000.03
+2023,1,Q1,North,Salaries,18567.75
+2023,2,Q1,North,Salaries,16038.39
+2023,3,Q1,North,Salaries,18653.22
+2023,4,Q2,North,Salaries,17878.57
+2023,5,Q2,North,Salaries,14636.17
+2023,6,Q2,North,Salaries,16582.43
+2023,7,Q3,North,Salaries,15550.33
+2023,8,Q3,North,Salaries,17989.31
+2023,9,Q3,North,Salaries,17347.86
+2023,10,Q4,North,Salaries,18808.42
+2023,11,Q4,North,Salaries,17219.77
+2023,12,Q4,North,Salaries,18176.84
+2023,1,Q1,North,Marketing,4650.86
+2023,2,Q1,North,Marketing,4769.73
+2023,3,Q1,North,Marketing,5753.78
+2023,4,Q2,North,Marketing,5897.25
+2023,5,Q2,North,Marketing,5846.6
+2023,6,Q2,North,Marketing,5840.8
+2023,7,Q3,North,Marketing,5011.53
+2023,8,Q3,North,Marketing,5846.19
+2023,9,Q3,North,Marketing,5493.37
+2023,10,Q4,North,Marketing,5065.56
+2023,11,Q4,North,Marketing,5510.61
+2023,12,Q4,North,Marketing,5161.63
+2023,1,Q1,North,Rent & Utilities,3227.01
+2023,2,Q1,North,Rent & Utilities,2858.57
+2023,3,Q1,North,Rent & Utilities,3605.63
+2023,4,Q2,North,Rent & Utilities,2929.77
+2023,5,Q2,North,Rent & Utilities,3060.55
+2023,6,Q2,North,Rent & Utilities,3521.67
+2023,7,Q3,North,Rent & Utilities,3577.35
+2023,8,Q3,North,Rent & Utilities,2964.56
+2023,9,Q3,North,Rent & Utilities,2799.42
+2023,10,Q4,North,Rent & Utilities,3623.3
+2023,11,Q4,North,Rent & Utilities,3534.45
+2023,12,Q4,North,Rent & Utilities,2846.01
+2023,1,Q1,North,Logistics,2990.83
+2023,2,Q1,North,Logistics,2895.95
+2023,3,Q1,North,Logistics,3198.33
+2023,4,Q2,North,Logistics,2717.09
+2023,5,Q2,North,Logistics,3496.77
+2023,6,Q2,North,Logistics,3472.32
+2023,7,Q3,North,Logistics,3259.84
+2023,8,Q3,North,Logistics,2942.76
+2023,9,Q3,North,Logistics,2979.67
+2023,10,Q4,North,Logistics,3613.22
+2023,11,Q4,North,Logistics,2842.44
+2023,12,Q4,North,Logistics,2983.49
+2023,1,Q1,North,Technology,1996.04
+2023,2,Q1,North,Technology,1786.06
+2023,3,Q1,North,Technology,1640.03
+2023,4,Q2,North,Technology,1901.92
+2023,5,Q2,North,Technology,1880.51
+2023,6,Q2,North,Technology,1823.7
+2023,7,Q3,North,Technology,1861.55
+2023,8,Q3,North,Technology,1619.19
+2023,9,Q3,North,Technology,2092.88
+2023,10,Q4,North,Technology,2084.4
+2023,11,Q4,North,Technology,2089.59
+2023,12,Q4,North,Technology,1906.17
+2023,1,Q1,North,Administrative,1246.65
+2023,2,Q1,North,Administrative,1082.08
+2023,3,Q1,North,Administrative,1276.49
+2023,4,Q2,North,Administrative,1173.08
+2023,5,Q2,North,Administrative,1134.14
+2023,6,Q2,North,Administrative,1289.29
+2023,7,Q3,North,Administrative,993.43
+2023,8,Q3,North,Administrative,1172.49
+2023,9,Q3,North,Administrative,1106.16
+2023,10,Q4,North,Administrative,1163.22
+2023,11,Q4,North,Administrative,1178.46
+2023,12,Q4,North,Administrative,1088.81
+2023,1,Q1,South,Salaries,14628.76
+2023,2,Q1,South,Salaries,18784.3
+2023,3,Q1,South,Salaries,17941.66
+2023,4,Q2,South,Salaries,17089.46
+2023,5,Q2,South,Salaries,15708.29
+2023,6,Q2,South,Salaries,16277.58
+2023,7,Q3,South,Salaries,18949.83
+2023,8,Q3,South,Salaries,18690.56
+2023,9,Q3,South,Salaries,17604.11
+2023,10,Q4,South,Salaries,17579.42
+2023,11,Q4,South,Salaries,15427.43
+2023,12,Q4,South,Salaries,17561.28
+2023,1,Q1,South,Marketing,5320.61
+2023,2,Q1,South,Marketing,5191.64
+2023,3,Q1,South,Marketing,5662.4
+2023,4,Q2,South,Marketing,5020.96
+2023,5,Q2,South,Marketing,5157.92
+2023,6,Q2,South,Marketing,5296.89
+2023,7,Q3,South,Marketing,4617.23
+2023,8,Q3,South,Marketing,5677.75
+2023,9,Q3,South,Marketing,5476.57
+2023,10,Q4,South,Marketing,5298.72
+2023,11,Q4,South,Marketing,4418.69
+2023,12,Q4,South,Marketing,5648.66
+2023,1,Q1,South,Rent & Utilities,3214.31
+2023,2,Q1,South,Rent & Utilities,3090.18
+2023,3,Q1,South,Rent & Utilities,3096.59
+2023,4,Q2,South,Rent & Utilities,3377.56
+2023,5,Q2,South,Rent & Utilities,3020.28
+2023,6,Q2,South,Rent & Utilities,2950.25
+2023,7,Q3,South,Rent & Utilities,2692.11
+2023,8,Q3,South,Rent & Utilities,3143.7
+2023,9,Q3,South,Rent & Utilities,3425.58
+2023,10,Q4,South,Rent & Utilities,3096.59
+2023,11,Q4,South,Rent & Utilities,2867.93
+2023,12,Q4,South,Rent & Utilities,3577.66
+2023,1,Q1,South,Logistics,3088.79
+2023,2,Q1,South,Logistics,2781.64
+2023,3,Q1,South,Logistics,2851.59
+2023,4,Q2,South,Logistics,3102.81
+2023,5,Q2,South,Logistics,2854.34
+2023,6,Q2,South,Logistics,2858.95
+2023,7,Q3,South,Logistics,2720.66
+2023,8,Q3,South,Logistics,2969.4
+2023,9,Q3,South,Logistics,3246.94
+2023,10,Q4,South,Logistics,3405.92
+2023,11,Q4,South,Logistics,3152.72
+2023,12,Q4,South,Logistics,3218.28
+2023,1,Q1,South,Technology,1855.13
+2023,2,Q1,South,Technology,1968.23
+2023,3,Q1,South,Technology,2104.16
+2023,4,Q2,South,Technology,2066.55
+2023,5,Q2,South,Technology,1787.34
+2023,6,Q2,South,Technology,1813.85
+2023,7,Q3,South,Technology,2003.17
+2023,8,Q3,South,Technology,1804.58
+2023,9,Q3,South,Technology,2107.61
+2023,10,Q4,South,Technology,2050.69
+2023,11,Q4,South,Technology,1988.35
+2023,12,Q4,South,Technology,2080.12
+2023,1,Q1,South,Administrative,1017.61
+2023,2,Q1,South,Administrative,1079.35
+2023,3,Q1,South,Administrative,1261.88
+2023,4,Q2,South,Administrative,1126.09
+2023,5,Q2,South,Administrative,1179.15
+2023,6,Q2,South,Administrative,1330.21
+2023,7,Q3,South,Administrative,1218.62
+2023,8,Q3,South,Administrative,1336.76
+2023,9,Q3,South,Administrative,1109.41
+2023,10,Q4,South,Administrative,1279.11
+2023,11,Q4,South,Administrative,1099.3
+2023,12,Q4,South,Administrative,1293.81
+2023,1,Q1,East,Salaries,19311.7
+2023,2,Q1,East,Salaries,15065.76
+2023,3,Q1,East,Salaries,15935.62
+2023,4,Q2,East,Salaries,18438.3
+2023,5,Q2,East,Salaries,17813.44
+2023,6,Q2,East,Salaries,14865.87
+2023,7,Q3,East,Salaries,16766.52
+2023,8,Q3,East,Salaries,17877.67
+2023,9,Q3,East,Salaries,14711.28
+2023,10,Q4,East,Salaries,16122.89
+2023,11,Q4,East,Salaries,14861.17
+2023,12,Q4,East,Salaries,15746.16
+2023,1,Q1,East,Marketing,5526.86
+2023,2,Q1,East,Marketing,4581.36
+2023,3,Q1,East,Marketing,5239.22
+2023,4,Q2,East,Marketing,4985.14
+2023,5,Q2,East,Marketing,5891.75
+2023,6,Q2,East,Marketing,5656.99
+2023,7,Q3,East,Marketing,4535.94
+2023,8,Q3,East,Marketing,5032.18
+2023,9,Q3,East,Marketing,5900.6
+2023,10,Q4,East,Marketing,4851.89
+2023,11,Q4,East,Marketing,4886.02
+2023,12,Q4,East,Marketing,5548.3
+2023,1,Q1,East,Rent & Utilities,3058.02
+2023,2,Q1,East,Rent & Utilities,3139.03
+2023,3,Q1,East,Rent & Utilities,3508.47
+2023,4,Q2,East,Rent & Utilities,3352.1
+2023,5,Q2,East,Rent & Utilities,3085.96
+2023,6,Q2,East,Rent & Utilities,3563.99
+2023,7,Q3,East,Rent & Utilities,3048.06
+2023,8,Q3,East,Rent & Utilities,3095.4
+2023,9,Q3,East,Rent & Utilities,2989.66
+2023,10,Q4,East,Rent & Utilities,2862.0
+2023,11,Q4,East,Rent & Utilities,2905.69
+2023,12,Q4,East,Rent & Utilities,2894.32
+2023,1,Q1,East,Logistics,2939.83
+2023,2,Q1,East,Logistics,2837.16
+2023,3,Q1,East,Logistics,3022.42
+2023,4,Q2,East,Logistics,3198.86
+2023,5,Q2,East,Logistics,3300.72
+2023,6,Q2,East,Logistics,3414.78
+2023,7,Q3,East,Logistics,2947.11
+2023,8,Q3,East,Logistics,3074.64
+2023,9,Q3,East,Logistics,3251.65
+2023,10,Q4,East,Logistics,2786.27
+2023,11,Q4,East,Logistics,2980.99
+2023,12,Q4,East,Logistics,3134.74
+2023,1,Q1,East,Technology,1754.6
+2023,2,Q1,East,Technology,1842.1
+2023,3,Q1,East,Technology,1972.47
+2023,4,Q2,East,Technology,1922.72
+2023,5,Q2,East,Technology,1899.38
+2023,6,Q2,East,Technology,1711.72
+2023,7,Q3,East,Technology,1953.97
+2023,8,Q3,East,Technology,1996.63
+2023,9,Q3,East,Technology,1686.96
+2023,10,Q4,East,Technology,1629.58
+2023,11,Q4,East,Technology,1865.65
+2023,12,Q4,East,Technology,1706.01
+2023,1,Q1,East,Administrative,1090.89
+2023,2,Q1,East,Administrative,994.28
+2023,3,Q1,East,Administrative,1309.74
+2023,4,Q2,East,Administrative,1062.11
+2023,5,Q2,East,Administrative,1141.17
+2023,6,Q2,East,Administrative,1017.82
+2023,7,Q3,East,Administrative,1281.47
+2023,8,Q3,East,Administrative,1098.73
+2023,9,Q3,East,Administrative,1325.01
+2023,10,Q4,East,Administrative,1304.21
+2023,11,Q4,East,Administrative,1034.23
+2023,12,Q4,East,Administrative,1332.43
+2023,1,Q1,West,Salaries,19067.09
+2023,2,Q1,West,Salaries,16385.1
+2023,3,Q1,West,Salaries,16275.64
+2023,4,Q2,West,Salaries,18757.94
+2023,5,Q2,West,Salaries,16351.48
+2023,6,Q2,West,Salaries,19185.89
+2023,7,Q3,West,Salaries,15340.65
+2023,8,Q3,West,Salaries,15315.27
+2023,9,Q3,West,Salaries,16420.66
+2023,10,Q4,West,Salaries,19155.51
+2023,11,Q4,West,Salaries,18303.95
+2023,12,Q4,West,Salaries,14524.91
+2023,1,Q1,West,Marketing,5729.48
+2023,2,Q1,West,Marketing,4692.22
+2023,3,Q1,West,Marketing,5378.72
+2023,4,Q2,West,Marketing,5844.23
+2023,5,Q2,West,Marketing,4629.4
+2023,6,Q2,West,Marketing,5408.81
+2023,7,Q3,West,Marketing,5473.9
+2023,8,Q3,West,Marketing,5781.27
+2023,9,Q3,West,Marketing,4847.05
+2023,10,Q4,West,Marketing,4973.02
+2023,11,Q4,West,Marketing,5927.79
+2023,12,Q4,West,Marketing,4506.95
+2023,1,Q1,West,Rent & Utilities,3390.27
+2023,2,Q1,West,Rent & Utilities,3501.36
+2023,3,Q1,West,Rent & Utilities,2817.86
+2023,4,Q2,West,Rent & Utilities,2786.25
+2023,5,Q2,West,Rent & Utilities,2778.42
+2023,6,Q2,West,Rent & Utilities,2892.66
+2023,7,Q3,West,Rent & Utilities,3071.32
+2023,8,Q3,West,Rent & Utilities,3392.98
+2023,9,Q3,West,Rent & Utilities,2806.77
+2023,10,Q4,West,Rent & Utilities,3580.84
+2023,11,Q4,West,Rent & Utilities,2829.65
+2023,12,Q4,West,Rent & Utilities,3163.39
+2023,1,Q1,West,Logistics,3551.74
+2023,2,Q1,West,Logistics,2874.92
+2023,3,Q1,West,Logistics,2973.34
+2023,4,Q2,West,Logistics,2781.14
+2023,5,Q2,West,Logistics,3507.69
+2023,6,Q2,West,Logistics,3522.58
+2023,7,Q3,West,Logistics,3424.87
+2023,8,Q3,West,Logistics,2980.57
+2023,9,Q3,West,Logistics,2778.23
+2023,10,Q4,West,Logistics,2862.91
+2023,11,Q4,West,Logistics,3235.12
+2023,12,Q4,West,Logistics,3241.45
+2023,1,Q1,West,Technology,1809.44
+2023,2,Q1,West,Technology,1631.52
+2023,3,Q1,West,Technology,2044.47
+2023,4,Q2,West,Technology,1815.94
+2023,5,Q2,West,Technology,1669.77
+2023,6,Q2,West,Technology,2025.66
+2023,7,Q3,West,Technology,1790.13
+2023,8,Q3,West,Technology,1603.67
+2023,9,Q3,West,Technology,1934.69
+2023,10,Q4,West,Technology,2088.63
+2023,11,Q4,West,Technology,1745.69
+2023,12,Q4,West,Technology,1691.74
+2023,1,Q1,West,Administrative,1007.16
+2023,2,Q1,West,Administrative,1045.49
+2023,3,Q1,West,Administrative,1206.08
+2023,4,Q2,West,Administrative,1177.82
+2023,5,Q2,West,Administrative,1260.7
+2023,6,Q2,West,Administrative,1309.74
+2023,7,Q3,West,Administrative,1133.6
+2023,8,Q3,West,Administrative,1129.94
+2023,9,Q3,West,Administrative,1289.86
+2023,10,Q4,West,Administrative,1289.74
+2023,11,Q4,West,Administrative,1182.94
+2023,12,Q4,West,Administrative,1079.12
+2024,1,Q1,North,Salaries,19926.31
+2024,2,Q1,North,Salaries,21734.36
+2024,3,Q1,North,Salaries,21187.14
+2024,4,Q2,North,Salaries,20587.91
+2024,5,Q2,North,Salaries,18492.52
+2024,6,Q2,North,Salaries,21597.9
+2024,7,Q3,North,Salaries,21112.97
+2024,8,Q3,North,Salaries,18526.11
+2024,9,Q3,North,Salaries,18696.74
+2024,10,Q4,North,Salaries,22474.68
+2024,11,Q4,North,Salaries,18566.55
+2024,12,Q4,North,Salaries,20357.74
+2024,1,Q1,North,Marketing,6628.5
+2024,2,Q1,North,Marketing,6031.6
+2024,3,Q1,North,Marketing,6269.65
+2024,4,Q2,North,Marketing,5952.51
+2024,5,Q2,North,Marketing,7180.73
+2024,6,Q2,North,Marketing,7294.83
+2024,7,Q3,North,Marketing,6453.49
+2024,8,Q3,North,Marketing,6154.87
+2024,9,Q3,North,Marketing,5842.13
+2024,10,Q4,North,Marketing,7175.01
+2024,11,Q4,North,Marketing,6792.93
+2024,12,Q4,North,Marketing,5876.68
+2024,1,Q1,North,Rent & Utilities,3745.56
+2024,2,Q1,North,Rent & Utilities,3752.27
+2024,3,Q1,North,Rent & Utilities,3153.42
+2024,4,Q2,North,Rent & Utilities,3928.93
+2024,5,Q2,North,Rent & Utilities,3547.94
+2024,6,Q2,North,Rent & Utilities,2990.31
+2024,7,Q3,North,Rent & Utilities,3822.51
+2024,8,Q3,North,Rent & Utilities,3457.48
+2024,9,Q3,North,Rent & Utilities,3868.66
+2024,10,Q4,North,Rent & Utilities,3325.23
+2024,11,Q4,North,Rent & Utilities,3776.58
+2024,12,Q4,North,Rent & Utilities,3127.19
+2024,1,Q1,North,Logistics,4039.06
+2024,2,Q1,North,Logistics,4644.87
+2024,3,Q1,North,Logistics,3879.88
+2024,4,Q2,North,Logistics,4403.92
+2024,5,Q2,North,Logistics,4290.14
+2024,6,Q2,North,Logistics,4563.53
+2024,7,Q3,North,Logistics,4904.11
+2024,8,Q3,North,Logistics,4844.98
+2024,9,Q3,North,Logistics,4743.92
+2024,10,Q4,North,Logistics,4497.99
+2024,11,Q4,North,Logistics,4977.91
+2024,12,Q4,North,Logistics,3866.56
+2024,1,Q1,North,Technology,2557.2
+2024,2,Q1,North,Technology,2862.11
+2024,3,Q1,North,Technology,2492.27
+2024,4,Q2,North,Technology,2931.58
+2024,5,Q2,North,Technology,2845.26
+2024,6,Q2,North,Technology,2645.76
+2024,7,Q3,North,Technology,2810.99
+2024,8,Q3,North,Technology,2924.93
+2024,9,Q3,North,Technology,2371.2
+2024,10,Q4,North,Technology,2205.9
+2024,11,Q4,North,Technology,2292.03
+2024,12,Q4,North,Technology,2807.38
+2024,1,Q1,North,Administrative,1307.63
+2024,2,Q1,North,Administrative,1351.17
+2024,3,Q1,North,Administrative,1355.97
+2024,4,Q2,North,Administrative,1183.69
+2024,5,Q2,North,Administrative,1470.48
+2024,6,Q2,North,Administrative,1485.54
+2024,7,Q3,North,Administrative,1275.96
+2024,8,Q3,North,Administrative,1246.62
+2024,9,Q3,North,Administrative,1213.78
+2024,10,Q4,North,Administrative,1460.43
+2024,11,Q4,North,Administrative,1462.34
+2024,12,Q4,North,Administrative,1300.66
+2024,1,Q1,South,Salaries,22644.17
+2024,2,Q1,South,Salaries,17022.54
+2024,3,Q1,South,Salaries,20902.47
+2024,4,Q2,South,Salaries,20790.04
+2024,5,Q2,South,Salaries,17333.26
+2024,6,Q2,South,Salaries,20585.76
+2024,7,Q3,South,Salaries,22554.68
+2024,8,Q3,South,Salaries,18793.99
+2024,9,Q3,South,Salaries,21808.05
+2024,10,Q4,South,Salaries,22706.98
+2024,11,Q4,South,Salaries,22602.98
+2024,12,Q4,South,Salaries,18137.32
+2024,1,Q1,South,Marketing,5716.6
+2024,2,Q1,South,Marketing,6113.43
+2024,3,Q1,South,Marketing,6827.78
+2024,4,Q2,South,Marketing,7209.66
+2024,5,Q2,South,Marketing,6196.12
+2024,6,Q2,South,Marketing,7260.55
+2024,7,Q3,South,Marketing,7036.77
+2024,8,Q3,South,Marketing,6948.46
+2024,9,Q3,South,Marketing,5865.63
+2024,10,Q4,South,Marketing,6415.26
+2024,11,Q4,South,Marketing,6746.99
+2024,12,Q4,South,Marketing,6817.1
+2024,1,Q1,South,Rent & Utilities,3368.13
+2024,2,Q1,South,Rent & Utilities,3872.44
+2024,3,Q1,South,Rent & Utilities,3728.69
+2024,4,Q2,South,Rent & Utilities,3812.18
+2024,5,Q2,South,Rent & Utilities,3559.77
+2024,6,Q2,South,Rent & Utilities,3874.44
+2024,7,Q3,South,Rent & Utilities,3859.44
+2024,8,Q3,South,Rent & Utilities,3213.65
+2024,9,Q3,South,Rent & Utilities,2938.31
+2024,10,Q4,South,Rent & Utilities,3460.64
+2024,11,Q4,South,Rent & Utilities,2966.29
+2024,12,Q4,South,Rent & Utilities,3562.09
+2024,1,Q1,South,Logistics,3866.5
+2024,2,Q1,South,Logistics,4309.32
+2024,3,Q1,South,Logistics,3708.09
+2024,4,Q2,South,Logistics,3987.93
+2024,5,Q2,South,Logistics,3950.52
+2024,6,Q2,South,Logistics,4636.93
+2024,7,Q3,South,Logistics,4188.11
+2024,8,Q3,South,Logistics,4793.08
+2024,9,Q3,South,Logistics,4489.53
+2024,10,Q4,South,Logistics,4547.05
+2024,11,Q4,South,Logistics,4952.83
+2024,12,Q4,South,Logistics,3786.71
+2024,1,Q1,South,Technology,2969.22
+2024,2,Q1,South,Technology,2329.91
+2024,3,Q1,South,Technology,2516.75
+2024,4,Q2,South,Technology,2653.65
+2024,5,Q2,South,Technology,2362.93
+2024,6,Q2,South,Technology,2592.7
+2024,7,Q3,South,Technology,2606.59
+2024,8,Q3,South,Technology,2729.89
+2024,9,Q3,South,Technology,2348.37
+2024,10,Q4,South,Technology,2783.64
+2024,11,Q4,South,Technology,2589.0
+2024,12,Q4,South,Technology,2600.26
+2024,1,Q1,South,Administrative,1532.01
+2024,2,Q1,South,Administrative,1333.07
+2024,3,Q1,South,Administrative,1477.7
+2024,4,Q2,South,Administrative,1330.78
+2024,5,Q2,South,Administrative,1288.89
+2024,6,Q2,South,Administrative,1135.26
+2024,7,Q3,South,Administrative,1272.25
+2024,8,Q3,South,Administrative,1138.87
+2024,9,Q3,South,Administrative,1353.89
+2024,10,Q4,South,Administrative,1291.5
+2024,11,Q4,South,Administrative,1438.43
+2024,12,Q4,South,Administrative,1312.68
+2024,1,Q1,East,Salaries,19818.51
+2024,2,Q1,East,Salaries,20873.36
+2024,3,Q1,East,Salaries,17664.23
+2024,4,Q2,East,Salaries,22416.6
+2024,5,Q2,East,Salaries,22193.55
+2024,6,Q2,East,Salaries,20368.01
+2024,7,Q3,East,Salaries,19331.07
+2024,8,Q3,East,Salaries,18394.17
+2024,9,Q3,East,Salaries,18294.86
+2024,10,Q4,East,Salaries,22760.14
+2024,11,Q4,East,Salaries,19772.25
+2024,12,Q4,East,Salaries,20710.33
+2024,1,Q1,East,Marketing,6764.75
+2024,2,Q1,East,Marketing,7262.85
+2024,3,Q1,East,Marketing,6460.33
+2024,4,Q2,East,Marketing,7088.17
+2024,5,Q2,East,Marketing,6116.9
+2024,6,Q2,East,Marketing,7212.73
+2024,7,Q3,East,Marketing,5901.09
+2024,8,Q3,East,Marketing,6715.12
+2024,9,Q3,East,Marketing,5598.29
+2024,10,Q4,East,Marketing,6266.99
+2024,11,Q4,East,Marketing,6682.13
+2024,12,Q4,East,Marketing,6055.42
+2024,1,Q1,East,Rent & Utilities,3728.68
+2024,2,Q1,East,Rent & Utilities,3804.87
+2024,3,Q1,East,Rent & Utilities,3509.71
+2024,4,Q2,East,Rent & Utilities,3833.87
+2024,5,Q2,East,Rent & Utilities,3317.05
+2024,6,Q2,East,Rent & Utilities,3660.03
+2024,7,Q3,East,Rent & Utilities,3191.9
+2024,8,Q3,East,Rent & Utilities,3562.54
+2024,9,Q3,East,Rent & Utilities,3146.22
+2024,10,Q4,East,Rent & Utilities,3771.88
+2024,11,Q4,East,Rent & Utilities,3924.16
+2024,12,Q4,East,Rent & Utilities,3010.15
+2024,1,Q1,East,Logistics,3696.4
+2024,2,Q1,East,Logistics,3776.02
+2024,3,Q1,East,Logistics,4697.25
+2024,4,Q2,East,Logistics,4809.03
+2024,5,Q2,East,Logistics,4568.5
+2024,6,Q2,East,Logistics,3713.11
+2024,7,Q3,East,Logistics,4540.52
+2024,8,Q3,East,Logistics,3875.07
+2024,9,Q3,East,Logistics,4243.47
+2024,10,Q4,East,Logistics,4873.2
+2024,11,Q4,East,Logistics,4799.96
+2024,12,Q4,East,Logistics,4184.66
+2024,1,Q1,East,Technology,2381.65
+2024,2,Q1,East,Technology,2582.92
+2024,3,Q1,East,Technology,2954.09
+2024,4,Q2,East,Technology,2411.87
+2024,5,Q2,East,Technology,2382.17
+2024,6,Q2,East,Technology,2718.36
+2024,7,Q3,East,Technology,2527.4
+2024,8,Q3,East,Technology,2568.68
+2024,9,Q3,East,Technology,2355.5
+2024,10,Q4,East,Technology,2345.3
+2024,11,Q4,East,Technology,2896.13
+2024,12,Q4,East,Technology,2533.21
+2024,1,Q1,East,Administrative,1489.91
+2024,2,Q1,East,Administrative,1439.86
+2024,3,Q1,East,Administrative,1369.03
+2024,4,Q2,East,Administrative,1176.3
+2024,5,Q2,East,Administrative,1334.09
+2024,6,Q2,East,Administrative,1359.77
+2024,7,Q3,East,Administrative,1287.91
+2024,8,Q3,East,Administrative,1344.61
+2024,9,Q3,East,Administrative,1350.89
+2024,10,Q4,East,Administrative,1217.23
+2024,11,Q4,East,Administrative,1332.71
+2024,12,Q4,East,Administrative,1214.63
+2024,1,Q1,West,Salaries,17125.9
+2024,2,Q1,West,Salaries,20082.94
+2024,3,Q1,West,Salaries,17117.62
+2024,4,Q2,West,Salaries,19461.15
+2024,5,Q2,West,Salaries,18975.07
+2024,6,Q2,West,Salaries,21699.95
+2024,7,Q3,West,Salaries,21556.85
+2024,8,Q3,West,Salaries,18166.45
+2024,9,Q3,West,Salaries,19171.45
+2024,10,Q4,West,Salaries,19683.78
+2024,11,Q4,West,Salaries,17797.88
+2024,12,Q4,West,Salaries,18142.95
+2024,1,Q1,West,Marketing,6565.19
+2024,2,Q1,West,Marketing,5927.87
+2024,3,Q1,West,Marketing,6518.91
+2024,4,Q2,West,Marketing,6609.51
+2024,5,Q2,West,Marketing,5849.59
+2024,6,Q2,West,Marketing,6028.28
+2024,7,Q3,West,Marketing,7312.78
+2024,8,Q3,West,Marketing,5759.59
+2024,9,Q3,West,Marketing,5717.42
+2024,10,Q4,West,Marketing,7460.81
+2024,11,Q4,West,Marketing,5555.31
+2024,12,Q4,West,Marketing,5737.47
+2024,1,Q1,West,Rent & Utilities,3205.85
+2024,2,Q1,West,Rent & Utilities,3837.28
+2024,3,Q1,West,Rent & Utilities,3117.33
+2024,4,Q2,West,Rent & Utilities,3836.02
+2024,5,Q2,West,Rent & Utilities,3498.65
+2024,6,Q2,West,Rent & Utilities,3262.82
+2024,7,Q3,West,Rent & Utilities,3101.11
+2024,8,Q3,West,Rent & Utilities,3645.49
+2024,9,Q3,West,Rent & Utilities,3230.69
+2024,10,Q4,West,Rent & Utilities,3624.01
+2024,11,Q4,West,Rent & Utilities,2945.64
+2024,12,Q4,West,Rent & Utilities,3556.56
+2024,1,Q1,West,Logistics,4324.37
+2024,2,Q1,West,Logistics,4465.49
+2024,3,Q1,West,Logistics,4165.76
+2024,4,Q2,West,Logistics,4917.84
+2024,5,Q2,West,Logistics,4787.23
+2024,6,Q2,West,Logistics,4532.29
+2024,7,Q3,West,Logistics,4578.08
+2024,8,Q3,West,Logistics,3721.23
+2024,9,Q3,West,Logistics,3945.92
+2024,10,Q4,West,Logistics,4653.56
+2024,11,Q4,West,Logistics,4696.92
+2024,12,Q4,West,Logistics,3714.91
+2024,1,Q1,West,Technology,2561.6
+2024,2,Q1,West,Technology,2236.84
+2024,3,Q1,West,Technology,2285.25
+2024,4,Q2,West,Technology,2317.23
+2024,5,Q2,West,Technology,2524.94
+2024,6,Q2,West,Technology,2880.4
+2024,7,Q3,West,Technology,2935.39
+2024,8,Q3,West,Technology,2429.12
+2024,9,Q3,West,Technology,2781.64
+2024,10,Q4,West,Technology,2646.48
+2024,11,Q4,West,Technology,2547.9
+2024,12,Q4,West,Technology,2834.39
+2024,1,Q1,West,Administrative,1501.99
+2024,2,Q1,West,Administrative,1202.33
+2024,3,Q1,West,Administrative,1517.69
+2024,4,Q2,West,Administrative,1298.88
+2024,5,Q2,West,Administrative,1230.48
+2024,6,Q2,West,Administrative,1300.55
+2024,7,Q3,West,Administrative,1519.71
+2024,8,Q3,West,Administrative,1163.95
+2024,9,Q3,West,Administrative,1312.49
+2024,10,Q4,West,Administrative,1338.59
+2024,11,Q4,West,Administrative,1238.33
+2024,12,Q4,West,Administrative,1271.97

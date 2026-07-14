@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_cost,unit_price,margin_pct
+PROD-001,Laptop Pro X1,Electronics,800,1200,33.33
+PROD-002,Laptop Pro X2,Electronics,950,1450,34.48
+PROD-003,Wireless Mouse,Electronics,25,45,44.44
+PROD-004,Mechanical Keyboard,Electronics,45,85,47.06
+PROD-005,4K Monitor,Electronics,350,550,36.36
+PROD-006,USB-C Hub,Electronics,35,65,46.15
+PROD-007,Webcam HD,Electronics,65,110,40.91
+PROD-008,Noise Cancelling Headphones,Electronics,120,200,40.0
+PROD-009,Tablet S10,Electronics,400,650,38.46
+PROD-010,Smartphone Stand,Electronics,15,30,50.0
+PROD-011,Executive Desk,Furniture,300,550,45.45
+PROD-012,Ergonomic Chair,Furniture,250,450,44.44
+PROD-013,Bookshelf,Furniture,80,150,46.67
+PROD-014,Filing Cabinet,Furniture,120,220,45.45
+PROD-015,Standing Desk,Furniture,400,750,46.67
+PROD-016,Office Sofa,Furniture,500,900,44.44
+PROD-017,Conference Table,Furniture,800,1500,46.67
+PROD-018,Whiteboard,Furniture,60,120,50.0
+PROD-019,Locker Unit,Furniture,150,280,46.43
+PROD-020,Reception Desk,Furniture,600,1100,45.45
+PROD-021,Printer Paper (Ream),Office Supplies,5,12,58.33
+PROD-022,Ballpoint Pens (Box),Office Supplies,3,8,62.5
+PROD-023,Sticky Notes Pack,Office Supplies,2,6,66.67
+PROD-024,Stapler,Office Supplies,8,18,55.56
+PROD-025,Binder Clips Pack,Office Supplies,2,5,60.0
+PROD-026,Highlighters Set,Office Supplies,4,10,60.0
+PROD-027,Notebook Pack,Office Supplies,6,14,57.14
+PROD-028,File Folders Pack,Office Supplies,3,8,62.5
+PROD-029,Whiteboard Markers,Office Supplies,5,12,58.33
+PROD-030,Tape Dispenser,Office Supplies,4,9,55.56

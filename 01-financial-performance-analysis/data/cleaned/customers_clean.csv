@@ -1,0 +1,501 @@
+customer_id,customer_name,segment,city,region,credit_limit,join_date
+CUST-0001,Patel-Horne,Small Business,Chicago,North,16020.13,2025-02-08
+CUST-0002,Wright Inc,Corporate,Atlanta,South,138573.88,2024-02-26
+CUST-0003,"Anderson, Blackburn and Martinez",Corporate,Chicago,North,82795.7,2024-11-07
+CUST-0004,"Lewis, Clark and Davis",Government,Detroit,North,83066.09,2025-04-04
+CUST-0005,"Cameron, Lowe and Carlson",Consumer,New York,East,36416.27,2023-04-08
+CUST-0006,Walsh Inc,Consumer,Philadelphia,East,14689.12,2024-02-10
+CUST-0007,"Moore, Maxwell and Simon",Corporate,New York,East,106989.1,2024-09-04
+CUST-0008,Johnson Ltd,Small Business,Philadelphia,East,41320.77,2023-06-25
+CUST-0009,Cole-Armstrong,Government,Los Angeles,West,61820.03,2023-11-09
+CUST-0010,"Lin, Wilson and Williams",Consumer,Philadelphia,East,36705.73,2023-04-01
+CUST-0011,"Thomas, Hernandez and Rodgers",Small Business,Detroit,North,49334.97,2022-05-08
+CUST-0012,Nguyen-Clark,Government,Atlanta,South,91696.04,2023-02-23
+CUST-0013,"Nguyen, Carson and Taylor",Small Business,Boston,East,20987.18,2022-11-23
+CUST-0014,Thompson PLC,Consumer,New York,East,29036.29,2024-09-14
+CUST-0015,Schroeder Group,Government,Houston,South,106918.32,2023-06-11
+CUST-0016,Alvarez-Moreno,Corporate,Miami,South,84357.21,2025-03-10
+CUST-0017,Pena and Sons,Government,Minneapolis,North,90161.13,2022-12-06
+CUST-0018,"Soto, Michael and Sanders",Consumer,Miami,South,34494.74,2024-04-18
+CUST-0019,"Lam, Cole and Valencia",Consumer,Phoenix,West,16919.61,2023-07-27
+CUST-0020,Montoya Inc,Government,Miami,South,184673.43,2022-10-03
+CUST-0021,"Bennett, Dennis and Johnson",Consumer,Seattle,West,49879.66,2022-05-01
+CUST-0022,Beck-Young,Corporate,Dallas,South,163367.32,2024-06-25
+CUST-0023,Thompson-Orozco,Consumer,Detroit,North,40643.57,2025-02-27
+CUST-0024,"Kennedy, Gray and Fry",Government,Los Angeles,West,107242.89,2022-06-15
+CUST-0025,Miller-Fritz,Corporate,Seattle,West,152042.51,2025-03-26
+CUST-0026,Hogan-Harding,Small Business,Minneapolis,North,10019.85,2022-04-11
+CUST-0027,Schmidt-Welch,Government,San Francisco,West,50486.8,2021-08-12
+CUST-0028,"Miller, Carter and Hayden",Corporate,Boston,East,180577.79,2024-08-19
+CUST-0029,Smith and Sons,Consumer,Boston,East,21826.12,2024-02-09
+CUST-0030,Stout-Bass,Small Business,Atlanta,South,26987.26,2023-07-08
+CUST-0031,Jackson-Wilson,Small Business,Minneapolis,North,15775.35,2023-10-01
+CUST-0032,Allen and Sons,Corporate,Atlanta,South,159786.14,2025-01-08
+CUST-0033,"Taylor, Hill and Graham",Consumer,Detroit,North,34688.79,2025-06-22
+CUST-0034,Martin LLC,Government,Miami,South,194654.44,2022-04-04
+CUST-0035,Ramirez Group,Government,Miami,South,199272.4,2023-07-06
+CUST-0036,Brock LLC,Government,Washington DC,East,68150.63,2022-12-13
+CUST-0037,"Martin, Wright and Keller",Small Business,Atlanta,South,5946.54,2023-02-06
+CUST-0038,Mueller Group,Corporate,Houston,South,60648.96,2021-09-04
+CUST-0039,"Murphy, Brown and Brown",Corporate,Detroit,North,185813.0,2023-11-21
+CUST-0040,"Hart, Turner and Brown",Consumer,New York,East,17531.48,2024-04-19
+CUST-0041,"Robinson, Evans and Mendoza",Consumer,San Francisco,West,37550.87,2022-02-01
+CUST-0042,"Caldwell, Reed and Donovan",Government,San Francisco,West,171124.55,2023-12-24
+CUST-0043,Nash LLC,Corporate,Atlanta,South,148847.41,2022-04-01
+CUST-0044,Valenzuela Group,Government,Washington DC,East,120053.7,2025-04-11
+CUST-0045,"Martin, Frey and Jones",Corporate,Chicago,North,110393.19,2024-10-06
+CUST-0046,Vasquez LLC,Consumer,New York,East,13621.55,2021-10-25
+CUST-0047,Garza PLC,Government,San Francisco,West,77523.21,2021-07-19
+CUST-0048,"Schmitt, Ball and Austin",Corporate,San Francisco,West,116469.61,2024-02-26
+CUST-0049,Oliver and Sons,Corporate,Chicago,North,195349.44,2024-11-11
+CUST-0050,"Johnson, Mclaughlin and Collins",Government,Houston,South,122846.17,2023-05-12
+CUST-0051,Wong and Sons,Corporate,Dallas,South,74695.57,2025-04-30
+CUST-0052,Hodges Inc,Small Business,Cleveland,North,46693.31,2024-06-03
+CUST-0053,"Blair, Keller and Holloway",Government,Seattle,West,154488.73,2023-10-21
+CUST-0054,Oconnell-Donovan,Consumer,San Francisco,West,18351.85,2024-02-28
+CUST-0055,"Scott, Bush and Stanley",Small Business,Chicago,North,7572.44,2025-04-27
+CUST-0056,Parker-Gonzalez,Corporate,San Francisco,West,194116.84,2023-05-21
+CUST-0057,Howell-Lee,Corporate,Detroit,North,139255.27,2021-11-11
+CUST-0058,"Davis, Avila and Walker",Corporate,Dallas,South,191239.42,2024-11-15
+CUST-0059,Bullock-Jenkins,Corporate,Atlanta,South,112883.74,2025-01-29
+CUST-0060,"Hill, Simmons and Johnson",Consumer,Philadelphia,East,35137.67,2024-09-16
+CUST-0061,Fisher LLC,Small Business,Boston,East,22810.36,2022-10-30
+CUST-0062,"Meza, Simpson and Young",Small Business,Washington DC,East,46805.82,2022-09-09
+CUST-0063,"Mitchell, Cunningham and Dunn",Government,Chicago,North,143173.89,2021-11-28
+CUST-0064,Gonzalez-Valencia,Consumer,Chicago,North,27764.81,2022-12-19
+CUST-0065,Vasquez-Edwards,Corporate,Miami,South,181890.54,2024-02-24
+CUST-0066,"Fletcher, Bradley and Murphy",Consumer,Philadelphia,East,24718.31,2025-06-18
+CUST-0067,"Juarez, Lopez and Lucas",Small Business,New York,East,46929.02,2025-01-27
+CUST-0068,Richardson-Sanford,Small Business,Detroit,North,10194.29,2024-01-29
+CUST-0069,"Porter, Tyler and Chavez",Small Business,Detroit,North,17679.03,2024-03-14
+CUST-0070,"Bean, Henry and Wilcox",Consumer,Miami,South,35937.37,2022-01-09
+CUST-0071,"Webb, Smith and Scott",Small Business,Washington DC,East,45740.14,2025-05-30
+CUST-0072,Cross PLC,Government,Chicago,North,174402.21,2021-08-15
+CUST-0073,Walsh-Cooper,Small Business,Chicago,North,39700.37,2024-05-02
+CUST-0074,"Thompson, Lloyd and Harris",Government,Boston,East,132752.06,2023-11-23
+CUST-0075,Lyons-Reed,Corporate,Los Angeles,West,61286.58,2022-03-25
+CUST-0076,"Schultz, Ramsey and Bentley",Small Business,Atlanta,South,31212.93,2024-11-09
+CUST-0077,Cowan-Leonard,Consumer,Dallas,South,6882.3,2023-03-07
+CUST-0078,"Allen, Cruz and Barron",Small Business,New York,East,14453.44,2024-07-06
+CUST-0079,Jackson LLC,Small Business,Atlanta,South,40105.23,2024-09-16
+CUST-0080,Green LLC,Consumer,San Francisco,West,43907.26,2024-05-03
+CUST-0081,Hill PLC,Corporate,Dallas,South,76904.1,2024-11-11
+CUST-0082,Gomez Inc,Consumer,Washington DC,East,17006.26,2021-08-05
+CUST-0083,Johnson-Carroll,Corporate,Cleveland,North,178788.99,2023-11-24
+CUST-0084,Sharp PLC,Government,Houston,South,102448.76,2022-01-09
+CUST-0085,"Scott, Parks and Hamilton",Corporate,Houston,South,149004.98,2024-10-04
+CUST-0086,"King, Smith and Anderson",Small Business,Seattle,West,43895.88,2025-05-11
+CUST-0087,Malone-Cortez,Government,Philadelphia,East,151927.72,2024-02-18
+CUST-0088,"Conrad, Michael and Pearson",Corporate,New York,East,181555.76,2025-03-01
+CUST-0089,Hernandez and Sons,Small Business,Boston,East,6721.57,2021-09-06
+CUST-0090,"Klein, Martin and Spencer",Small Business,Seattle,West,24637.72,2022-01-05
+CUST-0091,"Williams, Wood and Bell",Consumer,Cleveland,North,16462.51,2025-06-04
+CUST-0092,Freeman PLC,Consumer,Los Angeles,West,21389.97,2022-05-21
+CUST-0093,Moore-Flores,Small Business,Minneapolis,North,34852.44,2025-05-14
+CUST-0094,Garcia Inc,Small Business,Minneapolis,North,35010.18,2025-02-19
+CUST-0095,Cummings PLC,Small Business,Washington DC,East,29948.56,2024-01-30
+CUST-0096,Burgess-Palmer,Government,Dallas,South,151597.69,2022-07-21
+CUST-0097,"Clark, Smith and Cooper",Government,Miami,South,132190.58,2023-02-18
+CUST-0098,Rollins-Anderson,Small Business,Minneapolis,North,14458.22,2022-05-14
+CUST-0099,Ramirez-Shaw,Government,Washington DC,East,116323.97,2023-06-30
+CUST-0100,Price and Sons,Consumer,Dallas,South,34648.28,2022-01-27
+CUST-0101,"Anthony, Frost and Horne",Corporate,Philadelphia,East,172763.52,2023-05-12
+CUST-0102,"Ward, Graham and Joseph",Consumer,Miami,South,41295.33,2024-03-08
+CUST-0103,Lester PLC,Corporate,Atlanta,South,86726.38,2025-01-16
+CUST-0104,"Henderson, Levine and Williams",Government,Los Angeles,West,112166.15,2025-01-23
+CUST-0105,Melton PLC,Government,Dallas,South,109947.93,2024-08-19
+CUST-0106,Smith-Soto,Corporate,Atlanta,South,166763.06,2023-08-17
+CUST-0107,Parrish Inc,Government,Houston,South,57532.76,2022-02-28
+CUST-0108,"Burke, Ramirez and Cox",Government,Atlanta,South,70000.87,2021-09-22
+CUST-0109,"Stuart, Robinson and Bennett",Government,Seattle,West,141897.85,2021-08-14
+CUST-0110,Lloyd-Pitts,Consumer,Phoenix,West,38464.49,2023-01-26
+CUST-0111,Orozco LLC,Small Business,Phoenix,West,38829.96,2022-11-26
+CUST-0112,Smith Ltd,Consumer,Washington DC,East,17356.89,2024-11-06
+CUST-0113,Leonard Inc,Consumer,Minneapolis,North,17227.18,2022-05-13
+CUST-0114,Carter-Estes,Consumer,New York,East,11787.38,2022-10-26
+CUST-0115,"Brooks, Burton and Wagner",Consumer,San Francisco,West,7890.3,2023-07-14
+CUST-0116,Miller Inc,Government,Seattle,West,112366.14,2024-10-02
+CUST-0117,"Gross, Medina and Sutton",Government,Dallas,South,185725.77,2025-02-20
+CUST-0118,"Davila, Barnes and Carter",Government,Cleveland,North,50884.41,2024-12-19
+CUST-0119,Ball LLC,Government,Philadelphia,East,178017.19,2023-08-13
+CUST-0120,"Valentine, Nguyen and Freeman",Government,San Francisco,West,82913.25,2024-08-18
+CUST-0121,Nelson-Rowe,Corporate,Phoenix,West,108328.58,2023-06-15
+CUST-0122,Lewis PLC,Government,San Francisco,West,187931.24,2023-02-08
+CUST-0123,George-Bailey,Corporate,Cleveland,North,62592.12,2022-01-01
+CUST-0124,Johnson-Lawson,Government,San Francisco,West,77259.35,2025-06-21
+CUST-0125,Cruz and Sons,Small Business,Washington DC,East,14524.71,2023-04-05
+CUST-0126,Johnson LLC,Government,Philadelphia,East,91738.49,2022-04-30
+CUST-0127,Ward-Villarreal,Corporate,Seattle,West,120546.03,2024-04-20
+CUST-0128,White-Larson,Consumer,Minneapolis,North,34256.48,2024-08-28
+CUST-0129,Fischer PLC,Consumer,Chicago,North,13971.23,2025-04-18
+CUST-0130,West-Rice,Consumer,Detroit,North,10679.94,2023-08-02
+CUST-0131,"Carter, White and Harvey",Government,Detroit,North,154919.75,2024-01-29
+CUST-0132,Roach-Richardson,Corporate,Boston,East,166668.78,2022-04-05
+CUST-0133,"Hall, Smith and Mills",Corporate,Miami,South,136802.71,2024-05-18
+CUST-0134,"Owens, Anderson and Spencer",Government,Washington DC,East,191220.59,2025-04-28
+CUST-0135,"Lopez, Simmons and Gardner",Consumer,Atlanta,South,9585.56,2022-01-03
+CUST-0136,Cook-Smith,Corporate,New York,East,102080.56,2024-06-09
+CUST-0137,Long and Sons,Corporate,Seattle,West,125894.12,2023-12-01
+CUST-0138,"Carrillo, Hines and Brown",Government,New York,East,173349.64,2021-11-24
+CUST-0139,"Zimmerman, Garcia and Miles",Small Business,Cleveland,North,33601.33,2021-09-27
+CUST-0140,Fowler-Morales,Government,San Francisco,West,76420.54,2025-02-09
+CUST-0141,Espinoza-White,Government,Washington DC,East,115336.17,2025-05-15
+CUST-0142,"Singh, Villarreal and Phillips",Consumer,Philadelphia,East,42382.9,2022-05-02
+CUST-0143,Jones-Hicks,Government,Minneapolis,North,86579.52,2023-06-03
+CUST-0144,Anderson-Richards,Small Business,Phoenix,West,6291.5,2024-03-12
+CUST-0145,James-Gallegos,Government,Boston,East,81817.98,2021-10-10
+CUST-0146,Sharp LLC,Small Business,Philadelphia,East,44614.4,2023-04-15
+CUST-0147,Owens Group,Consumer,New York,East,8852.58,2021-10-16
+CUST-0148,Miller-Wright,Consumer,Phoenix,West,36077.42,2024-06-29
+CUST-0149,Rojas-Reed,Corporate,Phoenix,West,63958.0,2022-02-16
+CUST-0150,Chambers-Richardson,Consumer,Dallas,South,18779.27,2022-05-29
+CUST-0151,Diaz and Sons,Small Business,Washington DC,East,24147.67,2023-01-15
+CUST-0152,Smith Ltd,Government,Philadelphia,East,90637.46,2024-01-04
+CUST-0153,Wall-Washington,Corporate,Boston,East,158192.65,2024-11-26
+CUST-0154,Williams-Martinez,Consumer,New York,East,13619.34,2025-01-10
+CUST-0155,Martin Group,Small Business,Seattle,West,49122.98,2023-10-19
+CUST-0156,"Foster, Harris and Moore",Consumer,Miami,South,21239.65,2023-08-25
+CUST-0157,Burke-Harrison,Consumer,New York,East,17344.01,2024-10-30
+CUST-0158,"Garcia, Campos and Williams",Consumer,Minneapolis,North,33704.13,2023-01-04
+CUST-0159,Frank Ltd,Corporate,Los Angeles,West,136109.63,2021-07-18
+CUST-0160,"Wallace, Frost and Garcia",Government,Phoenix,West,101105.89,2022-07-31
+CUST-0161,"Hardy, Williams and Hicks",Government,Minneapolis,North,67113.07,2023-10-20
+CUST-0162,Arroyo Ltd,Government,Cleveland,North,61112.33,2023-05-13
+CUST-0163,Kelley-Williams,Consumer,Detroit,North,41501.39,2024-07-03
+CUST-0164,Drake Group,Consumer,New York,East,10330.32,2021-12-03
+CUST-0165,"Dominguez, Mitchell and Hardin",Government,San Francisco,West,117577.17,2022-01-16
+CUST-0166,Day and Sons,Government,Seattle,West,95807.04,2022-02-08
+CUST-0167,Graves Ltd,Consumer,Chicago,North,33148.18,2021-11-24
+CUST-0168,Mcdaniel Ltd,Consumer,New York,East,15793.93,2024-01-04
+CUST-0169,"Abbott, Moses and Estrada",Corporate,Detroit,North,111277.64,2021-08-09
+CUST-0170,Scott-Hardin,Corporate,Seattle,West,84721.44,2025-03-03
+CUST-0171,"Howard, Oliver and Hoover",Corporate,Washington DC,East,153107.74,2023-05-14
+CUST-0172,Weaver Ltd,Government,Boston,East,67216.45,2023-09-29
+CUST-0173,Lawson and Sons,Small Business,Houston,South,42198.4,2024-01-19
+CUST-0174,"Cooper, Smith and Hansen",Consumer,Chicago,North,40668.29,2021-09-07
+CUST-0175,Butler PLC,Corporate,Washington DC,East,120304.7,2024-11-01
+CUST-0176,Ritter-Wade,Small Business,Washington DC,East,27521.25,2023-06-16
+CUST-0177,King Inc,Corporate,Phoenix,West,139705.5,2023-12-14
+CUST-0178,Chapman-Harper,Small Business,Seattle,West,6163.92,2024-03-01
+CUST-0179,Owens and Sons,Small Business,Atlanta,South,30931.11,2025-01-30
+CUST-0180,George PLC,Government,Dallas,South,187410.92,2023-01-27
+CUST-0181,Williams PLC,Government,Dallas,South,195358.29,2024-08-26
+CUST-0182,Sanchez-Cruz,Government,Seattle,West,99996.26,2025-07-01
+CUST-0183,Bailey Inc,Small Business,Detroit,North,23524.03,2025-01-21
+CUST-0184,"Gibson, Love and Johnson",Government,Seattle,West,172034.91,2021-09-19
+CUST-0185,"Conner, Mcclain and Mercado",Corporate,Cleveland,North,97177.57,2022-05-23
+CUST-0186,"Rogers, Robertson and Clark",Government,New York,East,179736.59,2024-08-09
+CUST-0187,"Bernard, Larson and Monroe",Government,Cleveland,North,58130.61,2023-05-27
+CUST-0188,Tanner and Sons,Government,Washington DC,East,163998.58,2022-12-28
+CUST-0189,"Coleman, Rodriguez and Lucas",Consumer,Miami,South,46745.27,2025-03-23
+CUST-0190,"Garcia, Kelley and Fleming",Corporate,Phoenix,West,54330.42,2024-10-21
+CUST-0191,"Campbell, Ramirez and Higgins",Small Business,Houston,South,29787.76,2021-09-15
+CUST-0192,"Walker, Edwards and Stewart",Consumer,Los Angeles,West,49651.57,2024-03-30
+CUST-0193,Harrington Inc,Corporate,Cleveland,North,147156.45,2023-05-06
+CUST-0194,Butler-Gray,Small Business,Dallas,South,27899.24,2024-08-27
+CUST-0195,"Terry, Rivera and Tate",Government,Washington DC,East,197036.69,2022-05-12
+CUST-0196,Ford and Sons,Consumer,Dallas,South,22261.37,2022-02-09
+CUST-0197,Vaughn Inc,Small Business,Atlanta,South,39770.38,2024-02-27
+CUST-0198,Williams-Davis,Small Business,Seattle,West,41924.73,2025-03-13
+CUST-0199,Rhodes-Mendez,Government,Philadelphia,East,179789.09,2023-07-23
+CUST-0200,"Perkins, Mitchell and Benitez",Small Business,Phoenix,West,19959.8,2024-02-04
+CUST-0201,"Smith, Burns and Hunt",Small Business,Phoenix,West,44132.08,2022-06-16
+CUST-0202,Nguyen-Johnson,Consumer,Dallas,South,43520.58,2024-02-28
+CUST-0203,Oneal Group,Small Business,Los Angeles,West,38511.73,2024-02-10
+CUST-0204,Miller LLC,Consumer,Phoenix,West,27289.79,2025-06-27
+CUST-0205,Martinez Group,Small Business,Detroit,North,44136.51,2022-02-25
+CUST-0206,Wilson Inc,Government,Los Angeles,West,52302.14,2023-02-03
+CUST-0207,Ray-Miller,Consumer,Dallas,South,8367.27,2022-01-11
+CUST-0208,"Bryant, Jenkins and Jackson",Government,Philadelphia,East,147475.5,2022-01-25
+CUST-0209,"Johnson, Blackburn and Hammond",Small Business,Washington DC,East,33205.96,2022-07-20
+CUST-0210,"Bartlett, Nguyen and Ruiz",Corporate,Los Angeles,West,85215.54,2022-01-26
+CUST-0211,Bradley-Cherry,Corporate,Boston,East,115095.72,2025-04-30
+CUST-0212,Clark LLC,Government,Chicago,North,74954.72,2022-02-13
+CUST-0213,Nguyen-Montgomery,Corporate,New York,East,98656.2,2024-07-20
+CUST-0214,"Bradley, Collier and Jones",Small Business,Minneapolis,North,21867.85,2025-01-29
+CUST-0215,Chambers Inc,Government,Houston,South,134889.21,2023-06-11
+CUST-0216,"Johnson, Baker and Phillips",Consumer,Houston,South,8553.58,2021-11-06
+CUST-0217,"Gentry, Mccoy and Chen",Government,San Francisco,West,186924.35,2024-08-25
+CUST-0218,Strickland-King,Government,Houston,South,145685.69,2022-08-01
+CUST-0219,Davenport Group,Corporate,Seattle,West,184836.28,2024-08-11
+CUST-0220,Hammond-White,Consumer,Seattle,West,8323.79,2023-09-29
+CUST-0221,"Carpenter, Johnson and Perez",Government,Philadelphia,East,153547.03,2024-08-21
+CUST-0222,Brown PLC,Consumer,Seattle,West,49971.81,2024-11-21
+CUST-0223,Sloan-Joseph,Consumer,Los Angeles,West,22161.39,2023-10-15
+CUST-0224,Harrell-Maxwell,Small Business,Philadelphia,East,5987.28,2025-02-04
+CUST-0225,Smith-Thompson,Corporate,Seattle,West,134889.35,2023-12-29
+CUST-0226,"Kim, Perez and Mccoy",Small Business,Cleveland,North,39908.34,2022-06-23
+CUST-0227,"Hicks, Brandt and Bennett",Consumer,Miami,South,33647.8,2022-10-15
+CUST-0228,Johnson-Owen,Corporate,Boston,East,185510.56,2022-02-24
+CUST-0229,Lopez PLC,Government,Minneapolis,North,55004.68,2023-10-26
+CUST-0230,Jensen and Sons,Corporate,Boston,East,186444.17,2025-05-30
+CUST-0231,Johnson-Cook,Consumer,Washington DC,East,14035.77,2024-01-10
+CUST-0232,Jones Group,Consumer,Philadelphia,East,16563.65,2024-02-11
+CUST-0233,"Weaver, Jones and Bennett",Small Business,Seattle,West,41190.46,2022-04-06
+CUST-0234,"Jones, Sanchez and Ward",Consumer,Los Angeles,West,38936.82,2022-04-23
+CUST-0235,Wade LLC,Small Business,Dallas,South,9063.63,2025-05-27
+CUST-0236,Pearson and Sons,Small Business,Los Angeles,West,29145.75,2024-08-04
+CUST-0237,Lee-Neal,Small Business,Seattle,West,31305.2,2021-11-08
+CUST-0238,Little-Baldwin,Consumer,New York,East,26216.46,2021-08-16
+CUST-0239,Hill and Sons,Corporate,Boston,East,145310.59,2024-04-09
+CUST-0240,"Roach, Jackson and Hebert",Government,Seattle,West,67501.39,2021-12-17
+CUST-0241,"Duran, Hill and Franklin",Small Business,Chicago,North,49816.73,2023-04-23
+CUST-0242,Tate-Harris,Consumer,Chicago,North,44926.67,2025-04-18
+CUST-0243,Hunt Group,Government,Dallas,South,105651.73,2023-08-10
+CUST-0244,Vasquez Group,Government,San Francisco,West,148238.28,2022-09-30
+CUST-0245,Ryan-Wilson,Small Business,Phoenix,West,6472.23,2024-06-10
+CUST-0246,Mckinney LLC,Government,Boston,East,116704.38,2022-07-26
+CUST-0247,"Dyer, Sanchez and Atkins",Corporate,Miami,South,197139.16,2023-02-23
+CUST-0248,Fowler and Sons,Corporate,Philadelphia,East,109720.95,2024-06-02
+CUST-0249,Castillo PLC,Government,Atlanta,South,63751.01,2021-08-01
+CUST-0250,"Haley, Harding and Terry",Corporate,Atlanta,South,168019.19,2022-07-07
+CUST-0251,"Mason, Jackson and Fisher",Consumer,Houston,South,8087.46,2024-06-18
+CUST-0252,Cooke Inc,Consumer,Houston,South,19785.18,2022-05-05
+CUST-0253,Hoffman Ltd,Small Business,Atlanta,South,43628.28,2021-12-02
+CUST-0254,Montgomery Inc,Small Business,Houston,South,40933.12,2024-03-19
+CUST-0255,Brown Inc,Consumer,Chicago,North,5668.71,2022-04-28
+CUST-0256,Ashley and Sons,Corporate,Miami,South,76136.93,2022-07-27
+CUST-0257,"Brock, Lopez and Collins",Government,Detroit,North,128912.83,2023-12-12
+CUST-0258,Brewer PLC,Government,Cleveland,North,166702.56,2023-01-05
+CUST-0259,Gibson-Kirk,Consumer,Cleveland,North,47543.7,2023-09-20
+CUST-0260,"Montoya, Brooks and Estrada",Government,Minneapolis,North,146501.1,2022-08-14
+CUST-0261,Townsend PLC,Government,Chicago,North,177094.78,2021-12-11
+CUST-0262,"Watts, Ross and Blankenship",Government,Los Angeles,West,156860.2,2021-10-15
+CUST-0263,Anderson-Lozano,Corporate,Los Angeles,West,98316.77,2025-02-11
+CUST-0264,Evans LLC,Consumer,Atlanta,South,17375.72,2022-03-11
+CUST-0265,Harrington-Grimes,Small Business,Washington DC,East,25417.19,2024-07-13
+CUST-0266,Lester-Wade,Corporate,Los Angeles,West,177918.91,2024-03-03
+CUST-0267,Moore Group,Government,Dallas,South,183213.65,2023-04-16
+CUST-0268,Hardy Ltd,Government,Seattle,West,109809.53,2024-10-28
+CUST-0269,Salazar-Lopez,Government,Minneapolis,North,96878.54,2023-05-30
+CUST-0270,Webster-Ford,Consumer,Philadelphia,East,35906.95,2022-05-26
+CUST-0271,"Ward, Snyder and Hughes",Corporate,Los Angeles,West,174765.78,2025-01-16
+CUST-0272,Curry Inc,Corporate,Cleveland,North,161688.35,2022-06-23
+CUST-0273,"Buchanan, Ewing and Randolph",Corporate,Boston,East,137969.76,2023-10-19
+CUST-0274,Wang and Sons,Government,New York,East,103039.71,2025-01-01
+CUST-0275,Blake Inc,Small Business,Los Angeles,West,32018.45,2022-05-23
+CUST-0276,"Foster, Jones and Greene",Consumer,New York,East,11962.86,2024-04-29
+CUST-0277,Wu-Johnson,Corporate,San Francisco,West,102517.1,2022-11-16
+CUST-0278,Reyes PLC,Small Business,New York,East,30834.5,2023-05-13
+CUST-0279,Adkins Group,Small Business,Los Angeles,West,6302.89,2025-05-04
+CUST-0280,Hunt Ltd,Small Business,Philadelphia,East,20796.05,2024-09-23
+CUST-0281,Finley Group,Government,Houston,South,60437.81,2023-07-08
+CUST-0282,"Steele, Kelly and Hall",Consumer,Chicago,North,21928.75,2024-11-11
+CUST-0283,"Morrow, Smith and Craig",Consumer,Seattle,West,21652.39,2022-11-17
+CUST-0284,"Allen, Padilla and Johnston",Corporate,New York,East,73336.99,2021-10-08
+CUST-0285,Andrews and Sons,Small Business,Chicago,North,24940.08,2024-09-15
+CUST-0286,Anderson-Rose,Government,Phoenix,West,112127.56,2022-07-12
+CUST-0287,"Morales, Thompson and Waters",Small Business,Atlanta,South,24346.11,2022-05-07
+CUST-0288,"Morales, Clark and Butler",Small Business,Washington DC,East,7043.78,2025-04-29
+CUST-0289,"Parker, Cantrell and Brown",Corporate,Los Angeles,West,80663.47,2023-09-13
+CUST-0290,Willis Inc,Small Business,Houston,South,18025.12,2024-05-08
+CUST-0291,Gibbs-Soto,Government,Chicago,North,162052.12,2024-05-16
+CUST-0292,Dudley-Colon,Government,Houston,South,129887.35,2023-12-05
+CUST-0293,Skinner-Simpson,Corporate,Miami,South,109560.68,2023-03-25
+CUST-0294,Hartman-Pacheco,Corporate,Cleveland,North,118963.14,2024-07-21
+CUST-0295,Kemp-Ryan,Government,Minneapolis,North,136009.95,2024-03-23
+CUST-0296,Garrison and Sons,Corporate,Seattle,West,110754.85,2024-03-07
+CUST-0297,"Rocha, Thomas and Holden",Government,Boston,East,174803.89,2024-11-15
+CUST-0298,King PLC,Government,New York,East,176672.65,2022-11-23
+CUST-0299,Houston-Riggs,Government,Dallas,South,128594.38,2022-10-03
+CUST-0300,Martin and Sons,Small Business,Seattle,West,14970.74,2022-03-30
+CUST-0301,"Ramirez, Grant and Taylor",Corporate,Atlanta,South,129590.72,2022-04-22
+CUST-0302,"Walker, Nguyen and Wolfe",Small Business,Miami,South,37732.06,2025-01-02
+CUST-0303,"Brown, Savage and Wyatt",Corporate,Houston,South,71966.63,2023-01-25
+CUST-0304,"Waters, Kidd and Nelson",Consumer,Houston,South,39209.69,2021-08-01
+CUST-0305,"Smith, Moore and Phillips",Government,Detroit,North,119592.96,2023-12-17
+CUST-0306,Walton-Adkins,Small Business,Seattle,West,11793.08,2024-12-20
+CUST-0307,"Hernandez, Phillips and Reeves",Government,Cleveland,North,144707.77,2022-05-02
+CUST-0308,Williams Inc,Small Business,New York,East,27830.16,2022-08-17
+CUST-0309,"Johnson, Colon and Clark",Government,Washington DC,East,55641.09,2024-08-24
+CUST-0310,"Chung, Rodgers and Martin",Corporate,Philadelphia,East,146699.97,2024-10-15
+CUST-0311,Morales-Green,Government,Cleveland,North,137049.41,2023-02-15
+CUST-0312,Brown Group,Consumer,Cleveland,North,19468.7,2023-03-11
+CUST-0313,"Sharp, Reeves and Garcia",Corporate,San Francisco,West,117578.47,2023-03-28
+CUST-0314,Long-Bowman,Consumer,New York,East,6761.4,2024-02-09
+CUST-0315,"Williams, King and White",Consumer,Phoenix,West,21375.41,2023-08-10
+CUST-0316,"Franklin, Blackburn and Brown",Government,Washington DC,East,166169.72,2023-03-23
+CUST-0317,Perez and Sons,Corporate,Minneapolis,North,99453.61,2023-08-20
+CUST-0318,Hampton-Gutierrez,Small Business,Seattle,West,37568.01,2022-01-15
+CUST-0319,Wilson-Ramsey,Corporate,Miami,South,137410.93,2022-12-08
+CUST-0320,Salazar PLC,Small Business,Miami,South,48546.34,2023-06-27
+CUST-0321,"Pope, Choi and Malone",Corporate,San Francisco,West,96437.28,2022-11-11
+CUST-0322,"Reyes, Houston and Mahoney",Consumer,Seattle,West,35155.24,2024-12-20
+CUST-0323,"Juarez, Lewis and Frank",Small Business,Cleveland,North,5820.37,2023-12-15
+CUST-0324,"Gray, Ramirez and Cook",Consumer,Boston,East,20377.96,2021-12-18
+CUST-0325,"Gardner, Hughes and Brooks",Consumer,San Francisco,West,49998.95,2023-10-18
+CUST-0326,Stone Ltd,Small Business,Atlanta,South,42999.28,2022-02-23
+CUST-0327,Stevenson-Jackson,Small Business,Chicago,North,44437.67,2024-04-09
+CUST-0328,Martinez-Lyons,Consumer,Dallas,South,12301.12,2021-11-25
+CUST-0329,Fitzgerald Ltd,Corporate,Dallas,South,111628.79,2022-12-19
+CUST-0330,Jones-Clarke,Small Business,Dallas,South,38857.6,2021-11-06
+CUST-0331,Allen-Cobb,Consumer,San Francisco,West,18926.06,2023-02-01
+CUST-0332,"Garcia, Scott and Grant",Small Business,San Francisco,West,35523.81,2022-05-20
+CUST-0333,"Turner, Davis and Jones",Small Business,Phoenix,West,40015.58,2023-02-22
+CUST-0334,Robertson Group,Consumer,San Francisco,West,41056.67,2025-02-16
+CUST-0335,Trujillo-Ortega,Corporate,Miami,South,146176.86,2025-07-07
+CUST-0336,Kim Ltd,Corporate,New York,East,92759.45,2024-11-27
+CUST-0337,Parker-Rivers,Government,Miami,South,185795.93,2022-10-02
+CUST-0338,"Gonzalez, Snyder and Arnold",Corporate,Dallas,South,191961.99,2023-06-27
+CUST-0339,Macdonald PLC,Small Business,Dallas,South,46871.24,2024-02-16
+CUST-0340,"Moreno, Kennedy and Hamilton",Government,Los Angeles,West,125301.07,2025-05-21
+CUST-0341,Lowe PLC,Corporate,Dallas,South,106236.9,2024-01-11
+CUST-0342,Medina-Daniels,Corporate,Minneapolis,North,175876.44,2024-04-06
+CUST-0343,"Parker, Robinson and Liu",Consumer,Boston,East,6723.64,2023-01-10
+CUST-0344,Stone-Figueroa,Government,San Francisco,West,117290.22,2023-04-20
+CUST-0345,Taylor-Brewer,Corporate,Chicago,North,88388.59,2021-09-07
+CUST-0346,"Boyd, Watson and Taylor",Corporate,Dallas,South,166425.89,2023-01-25
+CUST-0347,Garcia-French,Corporate,Miami,South,57162.42,2024-03-06
+CUST-0348,"Williamson, Shields and Peters",Corporate,Phoenix,West,66628.68,2022-09-10
+CUST-0349,Thomas-Williams,Consumer,Los Angeles,West,37334.49,2024-05-21
+CUST-0350,Galvan Group,Corporate,Washington DC,East,142221.44,2025-03-23
+CUST-0351,Miller Ltd,Consumer,Dallas,South,34896.71,2025-02-23
+CUST-0352,Graham Ltd,Corporate,Minneapolis,North,193010.55,2023-06-28
+CUST-0353,George-Rodgers,Government,Cleveland,North,56530.16,2024-01-07
+CUST-0354,"Ward, Steele and Thomas",Small Business,Seattle,West,38629.25,2023-05-30
+CUST-0355,Burch-Soto,Small Business,New York,East,15850.67,2025-03-18
+CUST-0356,Keller LLC,Consumer,Minneapolis,North,6995.11,2023-04-11
+CUST-0357,Reed-Hicks,Government,Boston,East,197122.88,2023-08-29
+CUST-0358,Fisher Ltd,Consumer,San Francisco,West,7839.52,2025-01-05
+CUST-0359,Rodriguez PLC,Small Business,Los Angeles,West,14071.59,2022-05-29
+CUST-0360,"Vaughan, Espinoza and Davis",Small Business,Atlanta,South,47001.69,2023-02-07
+CUST-0361,"Gillespie, Santiago and Diaz",Small Business,Phoenix,West,6647.93,2023-05-24
+CUST-0362,Smith Group,Small Business,Miami,South,43796.23,2022-11-24
+CUST-0363,"Hale, Everett and Stevenson",Small Business,Minneapolis,North,10601.38,2022-06-14
+CUST-0364,Walters-Martinez,Government,Washington DC,East,161496.16,2022-11-19
+CUST-0365,Moreno-Brown,Consumer,Seattle,West,27329.15,2022-05-12
+CUST-0366,Arellano-Johnson,Small Business,Seattle,West,41051.66,2023-09-28
+CUST-0367,Atkinson-Morris,Government,Los Angeles,West,140367.99,2022-01-23
+CUST-0368,"Terry, Wright and Hall",Small Business,Miami,South,9616.91,2023-04-05
+CUST-0369,Clark and Sons,Small Business,Philadelphia,East,25066.21,2021-12-29
+CUST-0370,Cox PLC,Government,San Francisco,West,102732.05,2022-10-30
+CUST-0371,Wilkins Inc,Government,Minneapolis,North,91183.3,2022-04-05
+CUST-0372,Wallace-Collins,Government,Chicago,North,104496.67,2023-02-06
+CUST-0373,Baird PLC,Consumer,Atlanta,South,43190.12,2025-06-25
+CUST-0374,Morrow-Davis,Consumer,Los Angeles,West,8025.5,2023-03-26
+CUST-0375,Cochran-Velazquez,Government,Philadelphia,East,192420.07,2022-10-24
+CUST-0376,Graves-Sutton,Government,Detroit,North,192323.53,2023-06-13
+CUST-0377,Fox LLC,Corporate,Washington DC,East,136088.27,2025-05-01
+CUST-0378,"Lopez, Osborne and Chapman",Small Business,Washington DC,East,34230.23,2022-10-19
+CUST-0379,Case-Everett,Corporate,Atlanta,South,160351.23,2024-05-19
+CUST-0380,"Ferguson, Randolph and Foster",Corporate,Phoenix,West,89266.5,2023-11-19
+CUST-0381,Ramirez and Sons,Consumer,Washington DC,East,49836.43,2025-01-28
+CUST-0382,Norris-Kim,Consumer,Washington DC,East,10518.68,2022-05-29
+CUST-0383,"Simpson, Bullock and Wilkerson",Consumer,Cleveland,North,45440.56,2022-06-25
+CUST-0384,Braun Ltd,Small Business,Los Angeles,West,35052.79,2024-08-28
+CUST-0385,Cisneros PLC,Small Business,Minneapolis,North,43311.29,2025-01-03
+CUST-0386,"Gardner, Hanson and Young",Consumer,Miami,South,10461.31,2024-11-21
+CUST-0387,Cannon Group,Consumer,Houston,South,40566.79,2024-01-08
+CUST-0388,Alexander-Bryant,Small Business,Minneapolis,North,26033.26,2024-02-15
+CUST-0389,"Daugherty, Smith and Howard",Corporate,Atlanta,South,96393.61,2022-09-14
+CUST-0390,Butler-Bailey,Government,Phoenix,West,173500.91,2024-02-08
+CUST-0391,Valdez-Harris,Small Business,Detroit,North,33905.24,2024-01-10
+CUST-0392,Robbins-Stout,Small Business,Phoenix,West,10775.06,2022-01-20
+CUST-0393,Waller-Hayes,Government,Houston,South,125429.57,2024-06-05
+CUST-0394,Rodriguez-Oliver,Consumer,Chicago,North,18685.6,2023-02-04
+CUST-0395,"Gilbert, Morris and Lewis",Consumer,Miami,South,20571.04,2022-02-20
+CUST-0396,Collins-Walters,Small Business,New York,East,13833.59,2024-06-02
+CUST-0397,Moreno-Howard,Small Business,Boston,East,32649.27,2025-01-19
+CUST-0398,"Gilbert, Cline and Reed",Consumer,Detroit,North,12704.03,2023-12-04
+CUST-0399,Scott-Warner,Corporate,New York,East,62183.43,2025-03-22
+CUST-0400,Smith-Wilson,Government,Boston,East,142716.26,2025-01-13
+CUST-0401,"Lyons, Williams and Adams",Small Business,Cleveland,North,33885.83,2024-05-06
+CUST-0402,Smith LLC,Consumer,Washington DC,East,41210.97,2024-05-11
+CUST-0403,Hill-Kelley,Government,Seattle,West,60945.95,2024-07-09
+CUST-0404,Hall Ltd,Government,Detroit,North,112343.26,2024-06-20
+CUST-0405,"Mitchell, Gallagher and Madden",Small Business,San Francisco,West,32299.71,2024-04-21
+CUST-0406,"Marshall, Sanchez and Davis",Small Business,Philadelphia,East,48891.84,2022-02-01
+CUST-0407,"Butler, Dean and Mullen",Corporate,Miami,South,97867.38,2022-02-16
+CUST-0408,"Moore, Salazar and Wiley",Small Business,Los Angeles,West,25231.82,2024-08-10
+CUST-0409,Lopez-Wade,Corporate,Atlanta,South,93531.8,2022-01-23
+CUST-0410,Anderson-Thompson,Consumer,Phoenix,West,48320.86,2022-05-21
+CUST-0411,Vega-Francis,Small Business,Miami,South,13542.53,2023-02-14
+CUST-0412,Smith Group,Government,Dallas,South,124813.96,2025-05-24
+CUST-0413,Simpson and Sons,Corporate,Washington DC,East,63507.36,2022-05-24
+CUST-0414,"Simpson, Carpenter and Wagner",Consumer,Phoenix,West,14681.5,2021-10-10
+CUST-0415,"Silva, Bautista and Pena",Corporate,New York,East,92203.45,2025-02-10
+CUST-0416,"Young, Garrett and Cooper",Corporate,Seattle,West,177075.85,2024-10-31
+CUST-0417,Davenport-Mendez,Small Business,San Francisco,West,37737.86,2023-03-13
+CUST-0418,Allen-Davis,Corporate,Seattle,West,110087.24,2021-11-07
+CUST-0419,Wolf and Sons,Small Business,Miami,South,8308.93,2021-08-22
+CUST-0420,Evans-Kane,Corporate,Seattle,West,69299.51,2022-03-04
+CUST-0421,Rogers-Petersen,Small Business,Cleveland,North,40770.38,2022-09-10
+CUST-0422,Fuentes Ltd,Consumer,Philadelphia,East,13957.6,2023-02-27
+CUST-0423,Mcdonald and Sons,Corporate,Los Angeles,West,55837.09,2022-12-06
+CUST-0424,Miller Inc,Government,Washington DC,East,72341.1,2022-07-24
+CUST-0425,"Gomez, Elliott and Martinez",Small Business,Miami,South,12312.59,2024-07-29
+CUST-0426,Davis Group,Government,Philadelphia,East,156310.97,2025-05-11
+CUST-0427,"Key, Gardner and Booth",Corporate,Washington DC,East,105253.67,2023-03-10
+CUST-0428,Murray LLC,Small Business,Cleveland,North,40853.97,2021-11-07
+CUST-0429,"Nichols, Powell and Knight",Small Business,Cleveland,North,48518.18,2025-06-25
+CUST-0430,"Mcclain, Bradford and Mccoy",Government,Atlanta,South,75576.81,2022-08-01
+CUST-0431,"Rogers, Valencia and Smith",Consumer,San Francisco,West,6420.67,2025-06-11
+CUST-0432,Brandt-Vega,Corporate,Detroit,North,116155.78,2024-07-27
+CUST-0433,Todd-Brown,Government,San Francisco,West,153575.04,2024-04-19
+CUST-0434,Howell-Pierce,Corporate,Phoenix,West,155866.28,2022-04-19
+CUST-0435,Cook-Thompson,Government,Miami,South,128821.57,2024-10-22
+CUST-0436,"Wolf, Cruz and Lloyd",Government,Boston,East,186818.62,2022-11-27
+CUST-0437,"Lee, Price and Landry",Small Business,Philadelphia,East,32453.45,2022-04-02
+CUST-0438,Davis-Matthews,Small Business,Houston,South,30113.9,2025-02-23
+CUST-0439,Shaw LLC,Small Business,Miami,South,36720.54,2024-06-20
+CUST-0440,White-Campbell,Government,Seattle,West,102320.48,2021-12-10
+CUST-0441,Mueller-Phillips,Corporate,Philadelphia,East,136021.52,2023-09-16
+CUST-0442,Salazar LLC,Small Business,Phoenix,West,47957.4,2024-10-22
+CUST-0443,"Mclean, Watkins and Peck",Corporate,Miami,South,93144.55,2022-10-21
+CUST-0444,"Rodriguez, Petersen and Terry",Government,Minneapolis,North,148395.81,2022-11-17
+CUST-0445,Miller-Keller,Consumer,San Francisco,West,42257.83,2024-03-13
+CUST-0446,Potts-Rosales,Consumer,Philadelphia,East,9915.2,2022-12-25
+CUST-0447,Braun-Wright,Corporate,Houston,South,150475.09,2024-08-31
+CUST-0448,Jones and Sons,Corporate,Houston,South,65029.69,2022-06-14
+CUST-0449,"Oliver, Jones and Cole",Corporate,Washington DC,East,152178.8,2022-12-18
+CUST-0450,Jenkins and Sons,Consumer,Atlanta,South,23310.84,2022-03-11
+CUST-0451,Thomas and Sons,Consumer,Phoenix,West,39016.0,2025-06-17
+CUST-0452,Williams Ltd,Small Business,Philadelphia,East,34065.41,2023-02-16
+CUST-0453,"Welch, Jennings and Anderson",Corporate,Detroit,North,186984.46,2025-01-30
+CUST-0454,Hall-Swanson,Consumer,Dallas,South,47026.52,2021-11-26
+CUST-0455,"Martinez, Jones and Dennis",Government,Cleveland,North,77946.74,2024-01-07
+CUST-0456,Griffith-Stevenson,Corporate,New York,East,94758.83,2023-07-12
+CUST-0457,Bell-Carey,Small Business,Minneapolis,North,25445.71,2024-02-11
+CUST-0458,Tyler Group,Government,San Francisco,West,90925.56,2023-07-24
+CUST-0459,Strong-Mcgee,Consumer,Minneapolis,North,37900.37,2023-09-22
+CUST-0460,Lee and Sons,Corporate,Boston,East,160492.68,2022-03-24
+CUST-0461,Bullock-Cortez,Consumer,Boston,East,32492.95,2023-01-28
+CUST-0462,Lambert-Perez,Small Business,Phoenix,West,8903.2,2021-10-12
+CUST-0463,Sandoval-Chambers,Consumer,Detroit,North,26485.43,2021-11-09
+CUST-0464,"Hoffman, Delgado and Edwards",Small Business,Atlanta,South,22260.85,2025-02-19
+CUST-0465,Gilbert-Horton,Small Business,Seattle,West,18587.56,2022-10-22
+CUST-0466,Mcneil Ltd,Small Business,Minneapolis,North,36174.59,2023-03-28
+CUST-0467,Floyd PLC,Government,Chicago,North,96020.95,2024-12-26
+CUST-0468,"Ray, Ross and Weber",Corporate,Seattle,West,145806.7,2022-01-08
+CUST-0469,Munoz-Downs,Consumer,Philadelphia,East,14860.79,2022-06-09
+CUST-0470,Carr-Hubbard,Consumer,Dallas,South,25474.04,2025-06-17
+CUST-0471,Young LLC,Government,Washington DC,East,163602.58,2023-04-13
+CUST-0472,Hamilton Ltd,Corporate,Houston,South,128826.0,2024-05-11
+CUST-0473,Vance Inc,Corporate,New York,East,59263.71,2022-10-10
+CUST-0474,"Vazquez, Clements and Moore",Consumer,Houston,South,19765.29,2025-01-01
+CUST-0475,Solis PLC,Consumer,Los Angeles,West,37261.31,2025-05-17
+CUST-0476,"Nelson, Gonzales and Cain",Government,Los Angeles,West,171303.81,2022-01-21
+CUST-0477,Adkins and Sons,Government,San Francisco,West,118519.77,2024-04-19
+CUST-0478,Lowe Inc,Small Business,Cleveland,North,37547.6,2022-11-05
+CUST-0479,Camacho-Gardner,Corporate,Seattle,West,161870.67,2025-06-09
+CUST-0480,Mason-Aguirre,Government,Chicago,North,101679.33,2025-07-08
+CUST-0481,Lewis-Peterson,Corporate,Chicago,North,197920.59,2022-07-01
+CUST-0482,Cooper-Martin,Small Business,Los Angeles,West,23399.01,2023-12-24
+CUST-0483,Arnold and Sons,Small Business,Dallas,South,49678.55,2024-05-18
+CUST-0484,Moore-Jackson,Government,Phoenix,West,106346.83,2025-01-01
+CUST-0485,Orozco-Howard,Corporate,Miami,South,76771.04,2024-09-23
+CUST-0486,Montgomery PLC,Consumer,San Francisco,West,42566.97,2022-07-16
+CUST-0487,Singh-Ayala,Government,Minneapolis,North,151024.98,2022-07-15
+CUST-0488,Allen-Hudson,Consumer,Phoenix,West,16138.04,2022-03-27
+CUST-0489,"Jennings, Shaw and Robles",Small Business,Boston,East,13481.62,2024-03-09
+CUST-0490,Russell PLC,Government,Chicago,North,142238.48,2021-08-22
+CUST-0491,Reeves PLC,Consumer,Detroit,North,8028.09,2021-10-23
+CUST-0492,Thomas-Moore,Corporate,Cleveland,North,86710.12,2025-01-14
+CUST-0493,"Fuller, Hayes and Atkins",Government,Cleveland,North,85150.89,2022-07-28
+CUST-0494,"Collins, Oliver and Richards",Consumer,Atlanta,South,27675.31,2024-04-13
+CUST-0495,Leach-Willis,Small Business,Boston,East,30986.37,2024-12-26
+CUST-0496,Nichols-Murillo,Small Business,Boston,East,44431.62,2023-08-25
+CUST-0497,Gordon Ltd,Small Business,Dallas,South,17381.93,2025-02-23
+CUST-0498,Valenzuela-Howell,Government,Dallas,South,57032.61,2022-09-02
+CUST-0499,Hanson Ltd,Small Business,Washington DC,East,36333.88,2023-04-14
+CUST-0500,Morgan and Sons,Small Business,San Francisco,West,21940.71,2023-09-13
