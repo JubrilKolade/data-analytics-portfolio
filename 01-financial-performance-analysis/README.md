@@ -374,7 +374,7 @@ python 02_data_cleaning.py
 python 03_eda_analysis.py
 
 👤 Author
-Your Name
+Jubril
 Data Analyst
 📧 your.email@gmail.com
 🔗 LinkedIn

@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,region,frequency,total_revenue,total_profit,avg_discount,revenue_rank,profit_rank,customer_tier
+CUST-0159,Frank Ltd,Corporate,West,31,507727.19,185833.49,8.3,1,1,Platinum
+CUST-0004,"Lewis, Clark and Davis",Government,North,27,435666.96,147694.02,11.2,2,2,Platinum
+CUST-0352,Graham Ltd,Corporate,North,27,424767.11,103020.53,12.9,3,36,Platinum
+CUST-0032,Allen and Sons,Corporate,South,21,400448.45,124051.75,12.0,4,13,Platinum
+CUST-0295,Kemp-Ryan,Government,North,28,390794.23,116192.01,14.6,5,22,Platinum
+CUST-0256,Ashley and Sons,Corporate,South,31,390018.11,134623.19,10.0,6,6,Platinum
+CUST-0017,Pena and Sons,Government,North,31,388570.33,137412.88,12.0,7,5,Platinum
+CUST-0047,Garza PLC,Government,West,30,380167.16,109533.68,14.0,8,29,Platinum
+CUST-0219,Davenport Group,Corporate,West,29,376129.16,127688.07,12.6,9,12,Platinum
+CUST-0423,Mcdonald and Sons,Corporate,West,29,374973.31,104565.83,16.3,10,35,Platinum
